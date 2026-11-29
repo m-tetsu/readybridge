@@ -1,27 +1,15 @@
 {
   "summary": {
-    "ran_at": "2026-11-28T03:49:32.260Z",
+    "ran_at": "2026-11-29T02:32:59.344Z",
     "pages_fetched": 800,
     "new": 0,
-    "changed": 13,
-    "unchanged": 787,
-    "skipped": 110
+    "changed": 1,
+    "unchanged": 799,
+    "skipped": 111
   },
   "new": [],
   "changed": [
-    "https://www.pref.fukui.lg.jp/index.html",
-    "https://www.mhlw.go.jp/index.html",
-    "https://www.mlit.go.jp/mizukokudo/index.html",
-    "https://www.mlit.go.jp/mizukokudo/sabo/index.html",
-    "https://www.bousai.go.jp/index.html",
-    "https://www.cao.go.jp/",
-    "https://www.chusho.meti.go.jp/",
-    "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html",
-    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
-    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
-    "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html",
-    "https://www.pref.ishikawa.lg.jp/shigoto/index.html",
-    "https://www.pref.ishikawa.lg.jp/kensei/index.html"
+    "https://www.pref.fukui.lg.jp/index.html"
   ],
   "unchanged": [
     "https://www.chusho.meti.go.jp/saigai.html",
@@ -209,6 +197,7 @@
     "https://www.jfc.go.jp/n/rate/index.html",
     "https://www.jfc.go.jp/n/finance/search/keitoku.html",
     "https://www.jfc.go.jp/n/finance/search/sogyo_tokurei_m.html",
+    "https://www.mhlw.go.jp/index.html",
     "https://www.mhlw.go.jp/stf/seisakunitsuite/index.html",
     "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/index.html",
     "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/index.html",
@@ -390,8 +379,10 @@
     "https://www.nta.go.jp/taxes/zeirishi/zeirishiseido/qa.htm",
     "https://www.nta.go.jp/taxes/sake/index.htm",
     "https://www.nta.go.jp/taxes/kids/index.htm",
+    "https://www.mlit.go.jp/mizukokudo/index.html",
     "https://www.mlit.go.jp/river/kasen/index.html",
     "https://www.mlit.go.jp/river/dam/index.html",
+    "https://www.mlit.go.jp/mizukokudo/sabo/index.html",
     "https://www.mlit.go.jp/river/kaigan/index.html",
     "https://www.mlit.go.jp/mizukokudo/mizsei/index.html",
     "https://www.mlit.go.jp/river/bousai/index.html",
@@ -423,10 +414,12 @@
     "https://www.bousai.go.jp/kyoiku/kigyou/",
     "https://disaportal.gsi.go.jp/",
     "https://www.river.go.jp/",
+    "https://www.bousai.go.jp/index.html",
     "https://www.bousai.go.jp/oyakudachi/info_general.html",
     "https://www.bousai.go.jp/oyakudachi/info_kigyou.html",
     "https://www.bousai.go.jp/oyakudachi/info_jichitai.html",
     "https://www.cao.go.jp/search/notice-search.html",
+    "https://www.cao.go.jp/",
     "https://www.cao.go.jp/seisaku/seisaku.html",
     "https://www.bousai.go.jp/taisaku/index.html",
     "https://www.bousai.go.jp/oukyu/hinankankoku/index.html",
@@ -520,6 +513,7 @@
     "https://www.caicm.go.jp/business/keizokuryoku.html",
     "https://www.chusho.meti.go.jp/keiei/antei/bousai/2024/240115.html",
     "https://www.chusho.meti.go.jp/keiei/antei/bousai/2022/220627.html",
+    "https://www.chusho.meti.go.jp/",
     "https://www.chusho.meti.go.jp/keiei/index.html",
     "https://www.chusho.meti.go.jp/keiei/antei/index.html",
     "https://www.chusho.meti.go.jp/bcp/contents/level_a/bcpgl_01_3.html",
@@ -678,7 +672,6 @@
     "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/karikae_youken.pdf",
     "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/karikae_gaiyo.pdf",
     "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/keikaku_sample.pdf",
-    "https://www.chusho.meti.go.jp/shogyo/shogyo/2024/241011kino_fukugo.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2024/241004nariwai.pdf",
     "https://www.chusho.meti.go.jp/shogyo/shogyo/2024/240925kino_fukugo.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2024/240910nariwai.pdf",
@@ -774,7 +767,13 @@
     "https://www.jpo.go.jp/system/patent/pct/tetuzuki/yusenken_kaifuku.html",
     "https://www.pref.ishikawa.lg.jp/index.html",
     "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html",
+    "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html",
+    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
+    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
+    "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html",
     "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html",
+    "https://www.pref.ishikawa.lg.jp/shigoto/index.html",
+    "https://www.pref.ishikawa.lg.jp/kensei/index.html",
     "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html",
     "https://www.pref.ishikawa.lg.jp/shinsei/index.html",
     "https://www.pref.ishikawa.lg.jp/kensei/soshiki/kenshokuin/index.html",
@@ -810,7 +809,8 @@
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/hisai_attention.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_rishihokyu.html",
     "https://www.city.suzu.lg.jp/soshiki/7/16267.html",
-    "https://www.town.anamizu.lg.jp/site/r6notohantojishin/100691.html"
+    "https://www.town.anamizu.lg.jp/site/r6notohantojishin/100691.html",
+    "https://www.town.noto.lg.jp/kakuka/1009/gyomu/9/2/1284.html"
   ],
   "skipped": [
     [
@@ -1064,6 +1064,10 @@
     [
       "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/keikaku_yoshiki.xlsx",
       "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.chusho.meti.go.jp/shogyo/shogyo/2024/241011kino_fukugo.pdf",
+      "extract: InvalidPDFException Invalid PDF structure."
     ],
     [
       "https://www.kanto.meti.go.jp/seisaku/chushokigyo/nariwai/index.html",
