@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "bf0c5f656946b4f01c8c4d6dd7b8d9b57dd8620a70b09ed8c6d19d33ac1add61"
-fetched_at: "2026-10-31"
+content_hash: "0c3ae8fbc25fb3175e9d073afa42555cc78943674fbc59bfb540608ee22153ea"
+fetched_at: "2026-11-30"
 ---
 ホーム
 >
@@ -36,6 +36,7 @@ fetched_at: "2026-10-31"
 9月
 10月
 11月
+12月
 
 2025年
 

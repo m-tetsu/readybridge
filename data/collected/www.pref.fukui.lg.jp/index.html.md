@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "9b21f9f89eb1009ee22dc2980ac456c809b8fc5ccc1d351429607ba24a3599cc"
-fetched_at: "2026-11-29"
+content_hash: "81ff7cda3ca7d99710cd8b85c18b757eed2331c9fd6318b43b0b25b2010904f7"
+fetched_at: "2026-11-30"
 ---
 注目キーワード
 
@@ -141,7 +141,7 @@ FUKUI GATEWAY SAURUS 1000 Vol.1について
 
 よく見られているページ
 
-福井県担い手活動受入プロジェクトへの参加者募集について 福井県の公共工事・入札情報・電子入札 福井県の公共工事入札情報 ふくe-portal_トップページ 知事プロフィール 福井県の物品等電子入札 
+福井県担い手活動受入プロジェクトへの参加者募集について 福井県の公共工事・入札情報・電子入札 福井県の公共工事入札情報 知事プロフィール ふくe-portal_トップページ リチウムイオン電池は適切に処分してください！ 
 
 福井県について
 

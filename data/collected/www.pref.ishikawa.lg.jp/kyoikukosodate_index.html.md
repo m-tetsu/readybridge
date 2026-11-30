@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "96102f01bc1abb6ae25b2c9d1b0dd4bf4effc104852873c230050d6ffbec851d"
-fetched_at: "2026-11-28"
+content_hash: "aa2a1deb1036cf516754aa2bbdf8bd2dd65c67c0ecc7154da1f5827214f5e6d9"
+fetched_at: "2026-11-30"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+11月29日
+県民企画展示（マナビィコーナー）
+
 11月27日
 教育委員会生涯学習課
 
@@ -93,9 +96,6 @@ C
 
 11月26日
 教育委員会会議
-
-11月26日
-第20回教育委員会会議の開催予定について
 
 11月26日
 最新の刊行物を掲載しました。

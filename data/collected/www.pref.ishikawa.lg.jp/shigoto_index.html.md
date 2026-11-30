@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "b957bdc7bb8f899ce785a1483d5108a5e0533a914610fe0029574cb606932169"
-fetched_at: "2026-11-28"
+content_hash: "e1bc21a0018fe3aa7f8f4826f94e8f71a924c355bd1b7d750096968b08ab6c6a"
+fetched_at: "2026-11-30"
 ---
 石川県
 
@@ -85,10 +85,10 @@ C
 
 新着情報
 
-11月27日
-「県産材建築ビルダー」登録リスト
+11月30日
+旅行業について／新規登録申請に必要となる書類
 
-11月27日
+11月30日
 活動日程
 
 11月27日
