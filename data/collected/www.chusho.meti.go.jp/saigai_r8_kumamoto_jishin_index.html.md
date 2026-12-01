@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "669e3afa82b90c02eccb6ed545af9dc69e6dc1835e039c4d9b4770cbadda6764"
-fetched_at: "2026-11-17"
+content_hash: "a41534ad497729dfbf4a0129dc1fc62327a2f5e6a4b1450306b3e5baebe1db6b"
+fetched_at: "2026-12-01"
 ---
 令和8年熊本地震に伴う災害関連情報
 
@@ -44,6 +44,8 @@ Pause
 
 新着情報
 
+2026年11月30日
+「小規模事業者持続化補助金＜一般型・熊本地震災害支援枠＞」について、第1次公募の採択事業者を決定しました
 2026年11月16日
 「商店街にぎわい創出事業」の1次公募1次締切の補助事業者を採択しました
 2026年11月2日

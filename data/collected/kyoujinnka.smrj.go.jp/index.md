@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "d3df67279962c5469426f085363336c03eb843892175f153c9196838b1f99309"
-fetched_at: "2026-11-24"
+content_hash: "0b1d5d59bc73b5a12663c9b659e09c865b4d3297112c200cc70be719e47ddbb5"
+fetched_at: "2026-12-01"
 ---
 ジギョケイが
 気になる方
@@ -188,7 +188,7 @@ fetched_at: "2026-11-24"
 
 2026.10.07
 
-【参加者募集】災害対策本部初動対応ワークショップ～発災からの意思決定を体験する～
+【参加者募集】災害対策本部初動対応ワークショップ～発災からの意思決定を体験する～※受付終了※
 
 2025.12.09
 

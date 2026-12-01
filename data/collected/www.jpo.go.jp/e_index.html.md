@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "8e11d9bf05597ae1d6228f9acfb84bdb0d726cb830208f679237918cfe18cb9f"
-fetched_at: "2026-11-27"
+content_hash: "1eb97d92b622110f688fb759ad6f90ad564b72c75ed5e060a1a13291bda0b398"
+fetched_at: "2026-12-01"
 ---
 JAPAN PATENT OFFICE
 
@@ -226,19 +226,19 @@ More
 More
 
 Pickup News
+JPO Provided IP Viet Nam Examiners with Face-to-Face Examination Practice Training Program in Cooperation with Japan International Cooperation Agency (JICA)
+
+Pickup News
+12th ID5 Annual Meeting Concludes Successfully
+
+Pickup News
+The JPO Commissioner Gave a Speech at the IPBC Asia
+
+Pickup News
+The JPO held a bilateral meeting with the UAE Ministry of Economy and Tourism (MOET)
+
+Pickup News
 JPO and Directorate General of Intellectual Property (DGIP) Hold Joint Follow-up Seminar
-
-Pickup News
-WIPO First Global Forum on Intellectual Property and Artificial Intelligence held
-
-Pickup News
-JPO Provided MyIPO Examiners with Face-to-Face Examination Practice Training Program
-
-Pickup News
-JPO holds meeting with US Bar Liaison Council
-
-Pickup News
-The JPO Exchanged Views with Turkish Intellectual Property-Related Institutions
 
 PR & Social Media
 

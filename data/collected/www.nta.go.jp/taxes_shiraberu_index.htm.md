@@ -6,8 +6,8 @@ pillar: "recover"
 category: "tax"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "f5974c8469c5a8ef37f8e8ad078cb87336282fd8aa3271081ff481ca3ce738f1"
-fetched_at: "2026-10-10"
+content_hash: "31f67a7d599ec393f8de2cebcbc2889befb4214817765bf56f1766cd13bc622c"
+fetched_at: "2026-12-01"
 ---
 確定申告
 
@@ -15,7 +15,7 @@ fetched_at: "2026-10-10"
 確定申告期に多いお問合せ事項Ｑ＆Ａ
 確定申告書等の様式・手引き等
 
-確定申告特集
+確定申告特集（準備編）
 
 個人で事業を行っている方の記帳・帳簿等の保存
 

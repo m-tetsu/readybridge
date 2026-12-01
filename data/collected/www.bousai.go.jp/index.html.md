@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "8b03fee1da9a630fbc32924ee57cfa4ac7d8d3ecc956fb74c1368a47d88e322a"
-fetched_at: "2026-11-28"
+content_hash: "2173238febc16c9275417b37e118803744a9e55c5f07f0036f278692acf44b97"
+fetched_at: "2026-12-01"
 ---
 日本の防災をかえていく。
 
@@ -55,6 +55,7 @@ fetched_at: "2026-11-28"
 
 新着情報一覧
 
+12月01日公表第１回「国際防災協力に関する関係省庁連絡会議」を開催します（PDF形式：414KB）
 11月23日公表令和８年11月20日からの大雪に係る災害救助法の適用について（PDF形式：496KB）
 11月20日公表令和８年度大規模地震時医療活動訓練について（PDF形式：2.8MB）
 11月16日公表令和８年８月千葉豪雨等を踏まえた内水氾濫対策検討会（第３回）の開催について（PDF形式：400KB）
