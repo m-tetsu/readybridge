@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "48d150ae7e8a0e025531c9dfa6df2751c2f2d244f1fae50f3aa673d15dd39684"
-fetched_at: "2026-12-01"
+content_hash: "922ce3ffe23054682d626e7d27f9671fa1ac00dfabe2fa49c3c077c26c5cd3ff"
+fetched_at: "2026-12-02"
 ---
 お知らせ
 
@@ -38,13 +38,13 @@ fetched_at: "2026-12-01"
 大臣・副大臣・大臣政務官ページへ
 
 古川大臣
-ノーベル化学賞 硤合 憲三 東京理科大学栄誉教授による表敬訪問
+東京芸術大学の視察
 
 葉梨大臣
-葉梨大臣の沖縄訪問 （令和８年１１月２１日～２３日）
+葉梨大臣の「2026 北方領土展in Tokyo」視察
 
 古川大臣
-SIP第3期「海洋安全保障プラットフォームの構築」2026年度報告会に参加
+経団連による「次期バイオエコノミー戦略に向けた提言」の手交
 
 中司大臣
 第29回規制改革推進会議
