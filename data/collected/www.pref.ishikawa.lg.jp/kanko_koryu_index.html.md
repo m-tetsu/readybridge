@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "a30be699403bf41b86d88b27fcf871c36743fffc46d9621ae96d5a03453cb2ba"
-fetched_at: "2026-12-02"
+content_hash: "fe5de9d131c01fff28a5d5a80cb87f5e5003fabf10b6f67ca02b8912bc917c2e"
+fetched_at: "2026-12-03"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月3日
+きらめく！アート展
+
+12月3日
+「きらめく！アート展」周知用チラシデータ
+
 12月2日
 千里浜なぎさドライブウェイ交通規制情報
 
@@ -93,12 +99,6 @@ C
 
 12月2日
 外国人のための無料相談
-
-12月1日
-兼六園等の未来に向けたあるべき姿 検討委員会
-
-12月1日
-保健休養林施設（石川県健康の森）の指定管理者選定結果について
 
 新着情報一覧
 新着情報RSS

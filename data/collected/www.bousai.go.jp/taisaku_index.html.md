@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "23f300634861332b81c5cbdc9fd663b00aec70c05355729e9e4b2634ba5c942a"
-fetched_at: "2026-11-21"
+content_hash: "e467baea35b8f6b35d2eb59fd2405af4140d0052451ea64c3c804f95571cfb16"
+fetched_at: "2026-12-03"
 ---
 お役立ち情報
 一般向け
@@ -96,7 +96,7 @@ fetched_at: "2026-11-21"
 
 総合防災訓練
 
-総合防災訓練大綱
+総合防災訓練大綱・総合防災訓練実施計画
 
 総合防災訓練
 

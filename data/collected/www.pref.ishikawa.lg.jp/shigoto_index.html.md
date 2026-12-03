@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "261d7cb13f63b1b99bad254cb2c7fd785d3a777032bbc38e2526e0ffd8be7bcb"
-fetched_at: "2026-12-02"
+content_hash: "6c331321a1c7f0061345839cf4462eafab242c9797c67af8d53e2dd445989713"
+fetched_at: "2026-12-03"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
+12月3日
+これまでの検査結果
+
+12月3日
+気象災害対策関連情報
+
+12月3日
+活動日程
+
 12月2日
 チャレンジ支援補助金
 
 12月2日
 漁海況情報
-
-12月2日
-副業・兼業人材の活用について
-
-12月2日
-自動車整備科（普通課程）
-
-12月2日
-旅行業について
 
 新着情報一覧
 新着情報RSS

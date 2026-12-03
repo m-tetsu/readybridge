@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "dd18b5b86a8827ac631accc65c34e00f5ecafb76f98c8878bb44f94016b843e5"
-fetched_at: "2026-12-02"
+content_hash: "1c3f8a7435a61f6b5ea78163f5dcf0035abb7d450016599a8b863cb2afe535f2"
+fetched_at: "2026-12-03"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月3日
+いしかわ防災フェア2026
+
+12月3日
+「のとピッとスポット」について
+
 12月2日
 防災士育成講座のご案内
 
@@ -93,12 +99,6 @@ C
 
 12月1日
 石川県道路啓開計画策定協議会
-
-12月1日
-令和6年能登半島地震・奥能登豪雨の伝承のあり方検討委員会
-
-12月1日
-のとピッと地域公共交通連携（国実証事業）
 
 新着情報一覧
 新着情報RSS
