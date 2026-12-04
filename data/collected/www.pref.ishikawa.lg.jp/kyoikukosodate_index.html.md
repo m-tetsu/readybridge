@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "5f95428df815e4d29750ef8e504ab7e5b149275089cf1575f051b244068f020c"
-fetched_at: "2026-12-03"
+content_hash: "35fc476c9370f34f0f8dc2d81711a6c77dd25db7b102d27fe57970feb96fe9a5"
+fetched_at: "2026-12-04"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月4日
+安心こども基金（旧：保育環境整備基金）の執行状況について
+
+12月4日
+「親子向け食育セミナー」の参加者募集について
+
 12月3日
 教育委員会記者発表資料 令和8年度
 
@@ -93,12 +99,6 @@ C
 
 12月3日
 入学者募集
-
-12月3日
-社会的養護
-
-12月3日
-映画上映＆現場職員トークイベント
 
 新着情報一覧
 新着情報RSS

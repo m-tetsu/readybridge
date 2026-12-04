@@ -6,12 +6,16 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "bfa2ce283469b07b8a8484ddde9090f461ad5fb4988466b3da7bed7beecd51cd"
-fetched_at: "2026-12-01"
+content_hash: "a1f0174780d8552b319d9eb1693e0f044cf4aaf48dc8d86a99c145c3f6052485"
+fetched_at: "2026-12-04"
 ---
 > 
 
 お知らせ
+
+2026.12.04
+
+「治療と仕事の両立支援コーディネーターマニュアル」を更新いたしました。
 
 2026.12.01
 
@@ -24,10 +28,6 @@ fetched_at: "2026-12-01"
 2026.11.06
 
 岐阜産業保健総合支援センターへの不正アクセス及び個人情報等の漏えいについて
-
-2026.11.05
-
-両立支援コーディネーター基礎研修に関するアンケートのご依頼
 
 2026.11.02
 

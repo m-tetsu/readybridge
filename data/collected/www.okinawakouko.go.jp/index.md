@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "42f81cce4764001884538eb6e375829cc16f6c00c50157b60d13e1b1e673731d"
-fetched_at: "2026-12-03"
+content_hash: "5700fccff3a2b2adaf5bd74505e3fb29de2ca783abbf6a91506eb2e84e265e90"
+fetched_at: "2026-12-04"
 ---
 特別相談窓口
 
@@ -160,6 +160,10 @@ RSS
 
 セミナー・相談会
 店舗別セミナー・相談会一覧
+
+開催期間 2026年12月15日
+
+読谷村商工会における出張相談会の開催について
 
 開催期間 2026年12月17日
 

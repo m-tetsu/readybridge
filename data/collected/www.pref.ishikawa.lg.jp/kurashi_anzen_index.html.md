@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "1c3f8a7435a61f6b5ea78163f5dcf0035abb7d450016599a8b863cb2afe535f2"
-fetched_at: "2026-12-03"
+content_hash: "95538a43fb1548ec337c90a83cff40cae564c47c9848aac2d295c88c3c8122d4"
+fetched_at: "2026-12-04"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月4日
+令和8年（2026年）8月大雨に係る災害義援金の受付について
+
 12月3日
 いしかわ防災フェア2026
 
@@ -96,9 +99,6 @@ C
 
 12月2日
 災害時初動対応における計画・マニュアルについて
-
-12月1日
-石川県道路啓開計画策定協議会
 
 新着情報一覧
 新着情報RSS
