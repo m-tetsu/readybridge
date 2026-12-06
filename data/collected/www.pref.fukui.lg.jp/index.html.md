@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "6e7b251a45fcbb81dafebab404ee4efe0f9dff8a9cebdf1e1867da500b3e4878"
-fetched_at: "2026-12-05"
+content_hash: "c146fa6e82a1b151c2d0043a5ef0b98ea554c2fae687fbd2df8469796f4f4147"
+fetched_at: "2026-12-06"
 ---
 注目キーワード
 
@@ -151,7 +151,7 @@ RSS
 
 よく見られているページ
 
-福井県担い手活動受入プロジェクトへの参加者募集について 福井県の公共工事・入札情報・電子入札 福井県の公共工事入札情報 ふくe-portal_トップページ 知事プロフィール 福井県の物品等電子入札 
+福井県の公共工事・入札情報・電子入札 福井県の公共工事入札情報 ふくe-portal_トップページ 知事プロフィール 福井県の物品等電子入札 リチウムイオン電池は適切に処分してください！ 
 
 福井県について
 
