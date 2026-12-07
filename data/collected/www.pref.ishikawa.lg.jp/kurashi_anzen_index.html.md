@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "95538a43fb1548ec337c90a83cff40cae564c47c9848aac2d295c88c3c8122d4"
-fetched_at: "2026-12-04"
+content_hash: "e290f84b4c9f58f5bbbdeadd02468faf2c3ca5ecd4401188dedba0efd0345eb9"
+fetched_at: "2026-12-07"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月7日
+石川県防災人材バンク制度について掲載しました。
+
 12月4日
 令和8年（2026年）8月大雨に係る災害義援金の受付について
 
@@ -96,9 +99,6 @@ C
 
 12月2日
 防災士育成講座のご案内
-
-12月2日
-災害時初動対応における計画・マニュアルについて
 
 新着情報一覧
 新着情報RSS

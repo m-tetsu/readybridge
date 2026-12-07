@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "afdc0341df9cd857c8e55bd0d7b51a1ac8b285c8b77196c242e88c75f0eaa725"
-fetched_at: "2026-12-04"
+content_hash: "1b6b31e14a1fe197a16a4f59fd2695672d7be242b6f254b012e4186d4e4212fd"
+fetched_at: "2026-12-07"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
+12月7日
+起業促進補助金
+
+12月7日
+活動日程
+
+12月7日
+石川県内企業の人材確保支援事業について
+
 12月4日
 石川県制度金融要綱集
 
-12月3日
-これまでの検査結果
-
-12月3日
-気象災害対策関連情報
-
-12月3日
-活動日程
-
-12月2日
-チャレンジ支援補助金
+12月4日
+「県産材建築ビルダー」登録リスト
 
 新着情報一覧
 新着情報RSS

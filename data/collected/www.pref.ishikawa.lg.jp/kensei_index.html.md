@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "260906fdc21f69f7cabf529760f1647b490896a8a7f8cee6f4a121d20cb5c75e"
-fetched_at: "2026-12-04"
+content_hash: "f23c6ffeba2b066de5144186bf54585808c5e03f70b7587000607cdb152ff8cf"
+fetched_at: "2026-12-07"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月7日
+知事のページ - 知事の動き - 令和8年11月
+
 12月4日
 生産振興課の記者発表資料（令和8年度）
 
@@ -96,9 +99,6 @@ C
 
 12月4日
 女性活躍・県民協働課の記者発表資料（令和8年度）
-
-12月4日
-観光戦略課の記者発表資料（令和8年度）
 
 新着情報一覧
 新着情報RSS

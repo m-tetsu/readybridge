@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "bdb5f3234a11d72536d77f4efe3e520c2ca0cecf4a5327aad478b552fc71915d"
-fetched_at: "2026-12-04"
+content_hash: "db0af01f62a28dbf1ec3bc70205d29e38cf5e81783f66fad2b6732bab4853dd5"
+fetched_at: "2026-12-07"
 ---
 お知らせ
 
@@ -38,7 +38,10 @@ fetched_at: "2026-12-04"
 大臣・副大臣・大臣政務官ページへ
 
 中司大臣
-令和8年秋の年次公開検証（秋のレビュー）
+第6回行政改革推進会議
+
+中司大臣
+日本維新の会による中司大臣及び遠藤総理補佐官への提言手交
 
 城内大臣
 経済財政諮問会議 ※首相官邸ホームページへのリンク
@@ -48,9 +51,6 @@ fetched_at: "2026-12-04"
 
 古川大臣
 NIHONBASHI SPACE WEEK 2026 レセプションの登壇
-
-古川大臣
-東京芸術大学の視察
 
 葉梨大臣
 葉梨大臣の「2026 北方領土展in Tokyo」視察

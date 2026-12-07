@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "20cda654260c384817c6446260a61b2439fa8127bef189c06b860ff31230e919"
-fetched_at: "2026-12-04"
+content_hash: "6ffe58aa560736f0cb7ef5e90d2bf16ccec3921d11ce9c2d59e6de720528854b"
+fetched_at: "2026-12-07"
 ---
 石川県
 
@@ -85,7 +85,10 @@ C
 
 新着情報
 
-12月4日
+12月7日
+千里浜なぎさドライブウェイ交通規制情報
+
+12月7日
 パスポート申請のマイナポータルサイトのメンテナンスについて
 
 12月4日
@@ -96,9 +99,6 @@ C
 
 12月3日
 「きらめく！アート展」周知用チラシデータ
-
-12月2日
-千里浜なぎさドライブウェイ交通規制情報
 
 新着情報一覧
 新着情報RSS

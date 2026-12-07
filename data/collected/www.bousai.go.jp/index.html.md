@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "f0cd94b9bddf71329fe2719952e972e2b9c1e94e54a2df7d80bd4dae66a40a1b"
-fetched_at: "2026-12-03"
+content_hash: "0383dff43ab6ab1c8920c9e185a07c498ce6ad31a5bfffdc49687f663658729a"
+fetched_at: "2026-12-07"
 ---
 日本の防災をかえていく。
 
@@ -56,6 +56,7 @@ fetched_at: "2026-12-03"
 
 新着情報一覧
 
+12月07日公表防災局の業務の在り方に関する検討会（第３回）の開催について（PDF形式：515KB）
 12月03日公表「令和８年８月千葉豪雨等を踏まえた内水氾濫対策検討会(第４回)」を開催します（PDF形式：639KB）
 12月01日公表第１回「国際防災協力に関する関係省庁連絡会議」を開催します（PDF形式：414KB）
 11月23日公表令和８年11月20日からの大雪に係る災害救助法の適用について（PDF形式：496KB）

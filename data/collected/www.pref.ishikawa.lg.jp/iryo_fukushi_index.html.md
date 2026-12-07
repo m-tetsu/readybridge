@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "ad333539ee6c5e2817907fae45a4cf67f2795f0227f2806e72544da339426daf"
-fetched_at: "2026-12-04"
+content_hash: "ef73637ac52fa67021ae9e301317312ca367d92de82b7179c3d5ff84fe773242"
+fetched_at: "2026-12-07"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月7日
+石川県がん安心生活サポートハウス
+
 12月4日
 地方自治法施行令第167条の2第1項第3号による随意契約について
 
@@ -96,9 +99,6 @@ C
 
 12月4日
 指定障害福祉サービス事業者等一覧
-
-12月4日
-介護・福祉人材の確保について
 
 新着情報一覧
 新着情報RSS

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "24362f36b3d87725ce2f85a48aad62de89e8aef47231b484169cbd103a57c6a8"
-fetched_at: "2026-12-04"
+content_hash: "cda17a1506775cf3bf5f92feb737e3f12c0fdf85ce2e45eb8b7f258db357452a"
+fetched_at: "2026-12-07"
 ---
 石川県
 
@@ -98,7 +98,7 @@ C
 令和8年度第4回いしかわ森林環境基金評価委員会について
 
 12月4日
-住宅確保要配慮者円滑入居賃貸住宅（通称：セーフティネット住宅）について
+食品ロス削減
 
 新着情報一覧
 新着情報RSS

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "64f870c06ab0f7d7c65adda69879e53b05f95c2382109aea43aded4f33bb5f29"
-fetched_at: "2026-12-04"
+content_hash: "060dabf54db97c36d63de3555271618d9126c7f5f46e14f3bbf195f6ce3f155a"
+fetched_at: "2026-12-07"
 ---
 石川県
 
@@ -150,6 +150,7 @@ C
 
 注目情報
 
+【12月19日午前0時～午前8時】システムメンテナンスに伴う県ホームページの閲覧停止について
 県および県関係団体の一部ウェブサイトのメンテナンスについて
 「いしかわ里山里海サイクリングルート」を知事が自転車で走行しました！
 令和8年8月大雨に係る義援金の受付について
