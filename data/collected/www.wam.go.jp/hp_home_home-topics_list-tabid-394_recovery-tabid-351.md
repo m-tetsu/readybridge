@@ -6,8 +6,8 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "071eb17ebe63e2994d3b2befc26916404255511396dccc59b757516550da82a4"
-fetched_at: "2026-11-24"
+content_hash: "58ac59e72cf8e81f48025c6ae247bc6e76c0402445ed38158bb0a64bbdb03bcb"
+fetched_at: "2026-12-08"
 ---
 小
 
@@ -288,10 +288,6 @@ TOP
 令和8年1月21日からの大雪による災害
 
 青森県、秋田県、山形県、新潟県
-
-令和7年青森県東方沖を震源とする地震に伴う災害
-
-青森県、岩手県
 
 令和7年カムチャツカ半島付近の地震に伴う津波による災害
 

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "0e9a577e129572077df90825a87c5f2370cb1b12b00671f4ae6655e5c74a1273"
-fetched_at: "2026-12-07"
+content_hash: "16a6e3a95f2882a1c4f841a30d1fc36173174d19c5c317ca9d5087b0764dd843"
+fetched_at: "2026-12-08"
 ---
 特許庁
 
@@ -691,6 +691,9 @@ JPOちゅーぶ初の海外進出！DE&Iはいかにイノベーションを生�
 報道発表一覧を見る
 
 最近の動き
+インドネシアDGIP職員に対し、PCT受理官庁・国際調査機関業務に関する研修を実施しました
+
+最近の動き
 日韓・日中韓特許庁長官会合を開催しました
 
 最近の動き
@@ -701,9 +704,6 @@ JICAとの協力の下、ベトナム国家知的財産庁（IP Viet Nam）の�
 
 最近の動き
 河西長官がIPBC Asiaにて基調講演を行いました
-
-最近の動き
-UAE経済観光省（MOET）と長官バイ会談を実施しました
 
 イベント情報
 

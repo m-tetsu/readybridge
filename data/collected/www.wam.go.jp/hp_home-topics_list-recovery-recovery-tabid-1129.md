@@ -6,8 +6,8 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "69efa4602094474e449ccaf27ef30c42363166bc8621b797584a090933f52f88"
-fetched_at: "2026-11-25"
+content_hash: "9f4930a194e85a26ecd34cb649ee8cc16ce21c5abe40639cf1518ff3d9e375be"
+fetched_at: "2026-12-08"
 ---
 小
 
@@ -302,7 +302,6 @@ TOP
 令和8年6月24日からの大雨に伴う災害
 令和8年岩手県大槌町の林野火災による災害
 令和8年1月21日からの大雪による被害
-令和7年青森県東方沖を震源とする地震に伴う被害
 
  ※東日本大震災により被災された皆さまは 「(平成23年)東日本大震災で被災された皆さまへのお知らせ」をご覧ください。
 4.お問い合わせ先

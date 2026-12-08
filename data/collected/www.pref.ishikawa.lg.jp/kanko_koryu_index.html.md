@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "6ffe58aa560736f0cb7ef5e90d2bf16ccec3921d11ce9c2d59e6de720528854b"
-fetched_at: "2026-12-07"
+content_hash: "c5121e01712f5ad0047a4015e60ab9843b34a574062274aed7514cf017f397fc"
+fetched_at: "2026-12-08"
 ---
 石川県
 
@@ -85,7 +85,7 @@ C
 
 新着情報
 
-12月7日
+12月8日
 千里浜なぎさドライブウェイ交通規制情報
 
 12月7日

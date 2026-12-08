@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "154eba814694cce3a56ed86d0ed24afe1fbc1b43fd827a3a7fdfcd24718de658"
-fetched_at: "2026-12-07"
+content_hash: "bb45d939d459a64294fd4e5bab441aa7eb1f86ab2537ba84f419a72d4bc6f8ca"
+fetched_at: "2026-12-08"
 ---
 石川県
 
@@ -125,6 +125,7 @@ C
 商工労働部経営支援課
 
 起業促進補助金
+賃上げ事業者支援センター
 チャレンジ支援補助金
 営業再開支援補助金
 金沢事業者支援センター
@@ -135,7 +136,6 @@ R8.8大雨被災事業者再建支援補助金
 石川県なりわい再建支援補助金の交付決定について
 なりわい再建支援補助金の実績報告について
 商店街にぎわい創出事業補助金
-賃上げ事業者支援センター
 経営力強化総合支援アドバイザー制度
 石川県電気・ガス価格高騰緊急対策支援金 
 石川県なりわい再建資金利子補給補助金
