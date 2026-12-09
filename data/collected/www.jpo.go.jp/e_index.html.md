@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "f73bdb243244d8d65893f8918d1898d17d71af66cf17a6d89af39a9dc7541658"
-fetched_at: "2026-12-08"
+content_hash: "c437e887be1ae97d96d9c3b97975a35914a98a5fe87e0753e7c2a85fa92dd445"
+fetched_at: "2026-12-09"
 ---
 JAPAN PATENT OFFICE
 
@@ -226,6 +226,9 @@ More
 More
 
 Pickup News
+JPO Participates in the Five Trademark Offices (TM5) Annual Meeting
+
+Pickup News
 Japan Patent Office (JPO) Conducted Training on PCT Receiving Office and International Searching Authority Operations for DGIP Officials
 
 Pickup News
@@ -236,9 +239,6 @@ Pickup News
 
 Pickup News
 The JPO Commissioner Gave a Speech at the IPBC Asia
-
-Pickup News
-The JPO held a bilateral meeting with the UAE Ministry of Economy and Tourism (MOET)
 
 PR & Social Media
 

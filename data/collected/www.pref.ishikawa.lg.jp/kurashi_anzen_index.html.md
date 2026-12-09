@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "a76e387954b62bbd3be9e192b910ef1c95f33e5ac34416b14980f9d893e14ff3"
-fetched_at: "2026-12-08"
+content_hash: "a47b3d41003c26ef8b84c063d09e1b815727799caaab46f17ac1fd9e1b6189bb"
+fetched_at: "2026-12-09"
 ---
 石川県
 
@@ -89,13 +89,13 @@ C
 令和6年能登半島地震・奥能登豪雨復興祈念シンポジウム
 
 12月8日
+令和8年（2026年）8月大雨に係る災害義援金の受付について
+
+12月8日
 「冬トクキャンペーン」（12/1～2/28）
 
 12月7日
 石川県防災人材バンク制度について掲載しました。
-
-12月4日
-令和8年（2026年）8月大雨に係る災害義援金の受付について
 
 12月3日
 いしかわ防災フェア2026

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "782cea7a88010e631b7bda116ebe45094ffcd12ecd22483788d72bf0e198052d"
-fetched_at: "2026-12-08"
+content_hash: "c4a32c0d4c09fc19de6e9cfa12c23c0dcd221980613097da08838b378de476b3"
+fetched_at: "2026-12-09"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月9日
+いしかわ版里山づくりISO
+
+12月9日
+研修・講習会等
+
 12月8日
 社会資本整備総合交付金（都市公園事業）
 
@@ -93,12 +99,6 @@ C
 
 12月7日
 環境アセスメントの手続き状況
-
-12月7日
-「いしかわトキこども検定」について
-
-12月7日
-いしかわ里山みらいファンド里山振興事業助成金交付要綱・関係様式
 
 新着情報一覧
 新着情報RSS
