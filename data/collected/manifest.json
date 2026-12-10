@@ -18,9 +18,9 @@
     "file": "data/collected/www.mhlw.go.jp/stf_seisakunitsuite_bunya_0000121431_00177.html.md"
   },
   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00442.html": {
-    "hash": "471ac0c07456ca276b874b473e706129b8e23fce60e4b9e44f1003569ac36a33",
+    "hash": "fd15d5b76a502a4f965f49fdbc6d3a989e0a9534576013a35952868fc3649e8e",
     "title": "令和６年石川県能登地方を震源とする地震について｜厚生労働省",
-    "fetched_at": "2026-11-20",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.mhlw.go.jp/stf_seisakunitsuite_bunya_0000121431_00442.html.md"
   },
   "https://www.nta.go.jp/taxes/shiraberu/saigai/index.htm": {
@@ -804,9 +804,9 @@
     "file": "data/collected/www.jpo.go.jp/news_koho_saigai_saigai-tetsuduki-20240104.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai.html": {
-    "hash": "f3f988cda72a98b5bb5cebbaae28fc689e437706271e847ac9ed3dcca7a4d51a",
+    "hash": "3e931f63cf4d87039d33be409484679d6504f42d6711ae8f4004500c8f4272c5",
     "title": "石川県なりわい再建支援補助金 | 石川県",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_nariwai.html.md"
   },
   "https://www.pref.fukui.lg.jp/doc/sinsan/nariwai.html": {
@@ -864,9 +864,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/saigai_202401jishin-mokutekibetsu.html.md"
   },
   "https://www.pref.fukui.lg.jp/index.html": {
-    "hash": "cc2e077b83b65c9045c966433a5b1b1e11139b2d289712e71616e221c381cee5",
+    "hash": "18d9e2ed015bcd4dc98473fc816adf60ef2be4c234b5ee0689537a4a6f642c87",
     "title": "ホーム | 福井県ホームページ",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.fukui.lg.jp/index.html.md"
   },
   "https://www.pref.niigata.lg.jp/sec/kikitaisaku/240101jishin.html": {
@@ -906,9 +906,9 @@
     "file": "data/collected/www.jfc.go.jp/n_finance_search_sogyo_tokurei_m.html.md"
   },
   "https://www.mhlw.go.jp/index.html": {
-    "hash": "26c5a90eaa00b074df34e78c0ef5b95a25f6e04eeb2b770455919ee6f6f7452b",
+    "hash": "3a0527600b4e808d68f8186751cd912bf463a7da33835aba0404e08c581b0f94",
     "title": "ホーム｜厚生労働省",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.mhlw.go.jp/index.html.md"
   },
   "https://www.mhlw.go.jp/stf/seisakunitsuite/index.html": {
@@ -930,9 +930,9 @@
     "file": "data/collected/www.mhlw.go.jp/stf_seisakunitsuite_bunya_koyou_roudou_index.html.md"
   },
   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/index.html": {
-    "hash": "b6b927071c2033eca1f930dbe542472d347fa76ac26a6eee886f6afbf7173e74",
+    "hash": "e11921370ddf5d98bf7c4510c14b9cdb2f995ad332bf3a6ac647cccecb9f6bbe",
     "title": "労働基準 ｜厚生労働省",
-    "fetched_at": "2026-12-03",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.mhlw.go.jp/stf_seisakunitsuite_bunya_koyou_roudou_roudoukijun_index.html.md"
   },
   "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyufukin/pageL07_20200515.html": {
@@ -1422,9 +1422,9 @@
     "file": "data/collected/www.mhlw.go.jp/content_001264285.pdf"
   },
   "https://www.otit.go.jp/": {
-    "hash": "8deb50e0194c0b08b9f0ef20b2c557e51818bea01556c8fb16edb1eed6adf90b",
+    "hash": "9094c2805c904d5640d18488babfd5f4c2d8e90b9464be646fc44e45614116ce",
     "title": "外国人技能実習機構",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.otit.go.jp/index.md"
   },
   "https://www.mhlw.go.jp/content/001196814.pdf": {
@@ -1962,9 +1962,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/koukai_hojyokin_saitaku_2026_dl_260616001.pdf"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_kettei.html": {
-    "hash": "7f715062e0fd8376bc77572f2813f962a7fbfb498b754837e52070209e7209af",
+    "hash": "fe13ebd40e4ad0b9b48f9e9dccadb0a80e570dd78152220da2488f2be60f524f",
     "title": "石川県なりわい再建支援補助金の交付決定について | 石川県",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_nariwai_kettei.html.md"
   },
   "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260612001.pdf": {
@@ -1980,9 +1980,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/koukai_hojyokin_saitaku_2026_dl_260528001.pdf"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/hukkyuu_shotengai.html": {
-    "hash": "bb45d939d459a64294fd4e5bab441aa7eb1f86ab2537ba84f419a72d4bc6f8ca",
+    "hash": "2b3e46418399dd90cdbac460f9e499120832a8f6a8ef611a07828da1f163ef1f",
     "title": "商店街災害復旧事業補助金 | 石川県",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_hukkyuu_shotengai.html.md"
   },
   "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260520001.pdf": {
@@ -2658,9 +2658,9 @@
     "file": "data/collected/www.bousai.go.jp/pdf_240101_kyuujo2.pdf"
   },
   "https://www.jpo.go.jp/index.html": {
-    "hash": "f8a2bac16e648c2ff3ab7233fb24d7d9a3e3d9c599b571f3ea2a9a0d073b6a4d",
+    "hash": "d9b682455c0954fa342b307dbb5de169c65a6fe3e75a4c8b63dfa63590e80044",
     "title": "ホーム | 経済産業省 特許庁",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.jpo.go.jp/index.html.md"
   },
   "https://www.jpo.go.jp/e/index.html": {
@@ -2964,9 +2964,9 @@
     "file": "data/collected/www.jpo.go.jp/system_patent_pct_tetuzuki_yusenken_kaifuku.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/index.html": {
-    "hash": "e234ebe6330d51ce1b9a52829af655876e084daf99b2c47d564c1ce9cac9ae6b",
+    "hash": "92d7d4df4a5cfd6fe94cdc48e19bedabeaea690128bece37746ca6f28ae55612",
     "title": "石川県ホームページ",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html": {
@@ -2982,21 +2982,21 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/kurashi_anzen_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kurashi/index.html": {
-    "hash": "c4a32c0d4c09fc19de6e9cfa12c23c0dcd221980613097da08838b378de476b3",
+    "hash": "66162dedd08b7b32a966eac11099c8293df40d440555891809cc7332e98cd109",
     "title": "くらし・環境 | 石川県",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kurashi_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html": {
-    "hash": "86711749c844c6660fbd31024c9c40432baa330b8f429ea40c17ce845c31a1fa",
+    "hash": "21f4eeda9da6ebe6e83c2a12a9c770c0c1af54d4bc399ac527874b2d8bde3401",
     "title": "教育・子育て | 石川県",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kyoikukosodate_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html": {
-    "hash": "d918c5541960acf03efa396505644122abf2293505e2c52ed9415f242ab7a4be",
+    "hash": "24d1fe1d19b7cebbdd9f82cb36422cfb99f76b36e4b223d58f784354cdc5e102",
     "title": "医療・福祉 | 石川県",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/iryo_fukushi_index.html.md"
   },
   "https://www.chusho.meti.go.jp/saigai.html": {
@@ -3306,9 +3306,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/earthquake2011_download_110829NDC.pdf"
   },
   "http://www.okinawakouko.go.jp/": {
-    "hash": "5700fccff3a2b2adaf5bd74505e3fb29de2ca783abbf6a91506eb2e84e265e90",
+    "hash": "ee801531d30c554ccd0994010a51aa228c2b7605558b2e70432b9f3935576973",
     "title": "沖縄振興開発金融公庫",
-    "fetched_at": "2026-12-04",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.okinawakouko.go.jp/index.md"
   },
   "https://www.chusho.meti.go.jp/pamflet/g_book/h28/index.html": {
@@ -3588,9 +3588,9 @@
     "file": "data/collected/www.mlit.go.jp/river_kaigan_index.html.md"
   },
   "https://www.mlit.go.jp/mizukokudo/mizsei/index.html": {
-    "hash": "0238a17e0980d309f79b92ff08a43ce24d59822201c14f09090dc23a9bbf8472",
+    "hash": "459a2ea9fd087abad750a9a0e313697b3f4af005781d091393e5577efed41c49",
     "title": "水資源 - 国土交通省",
-    "fetched_at": "2026-12-01",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.mlit.go.jp/mizukokudo_mizsei_index.html.md"
   },
   "https://www.mlit.go.jp/river/bousai/index.html": {
@@ -3768,9 +3768,9 @@
     "file": "data/collected/www.river.go.jp/index.md"
   },
   "https://www.bousai.go.jp/index.html": {
-    "hash": "0383dff43ab6ab1c8920c9e185a07c498ce6ad31a5bfffdc49687f663658729a",
+    "hash": "8d522435ca95862d4eae75c5b8509f8314ce1a73a8eb0e2433f570a7e22c8c8c",
     "title": "防災庁",
-    "fetched_at": "2026-12-07",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.bousai.go.jp/index.html.md"
   },
   "https://www.bousai.go.jp/oyakudachi/info_general.html": {
@@ -3798,9 +3798,9 @@
     "file": "data/collected/www.cao.go.jp/search_notice-search.html.md"
   },
   "https://www.cao.go.jp/": {
-    "hash": "a75972a2e0772c0366555fd57fb7e59ce9d6aa6e643c62d32cae96b7ceb3c4cb",
+    "hash": "f16a0867cf892b9d53da512b1065e5085cf00695a5888c71709c6239f31df6aa",
     "title": "内閣府ホームページ",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.cao.go.jp/index.md"
   },
   "https://www.cao.go.jp/seisaku/seisaku.html": {
@@ -4374,9 +4374,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/keiei_antei_bousai_2022_220627.html.md"
   },
   "https://www.chusho.meti.go.jp/": {
-    "hash": "9251eec87ba6e065cdfdcbbe00ecd5775236aa28d1f71f3efe9c6ac3e1c38971",
+    "hash": "8426157cf90931b3b5cca2fb3153c5048b70c24eb42b5c011285fb95234da371",
     "title": "経済産業省 中小企業庁",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.chusho.meti.go.jp/index.md"
   },
   "https://www.chusho.meti.go.jp/keiei/index.html": {
@@ -4512,21 +4512,21 @@
     "file": "data/collected/www.chusho.meti.go.jp/keiei_shokibo_2024_240411nariwai.pdf"
   },
   "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html": {
-    "hash": "c5121e01712f5ad0047a4015e60ab9843b34a574062274aed7514cf017f397fc",
+    "hash": "63ddf805da236650a20c227d1b28751de0b14014883ee21f1b25bd334c8d215a",
     "title": "観光・文化・スポーツ | 石川県",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kanko_koryu_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/shigoto/index.html": {
-    "hash": "48612eec89bc8189f39eca81b618416af84d7bdcd01aa05bd2380690c9707cb0",
+    "hash": "600e7dd5282c8f2f456471514cb4bb3f460edc136454d5133c90b7da5d1b31b5",
     "title": "しごと・産業 | 石川県",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/shigoto_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kensei/index.html": {
-    "hash": "69c6b5962e5bd5042e74f3d07757e0f5f22f18f14c53b8c0e906a503a1a75472",
+    "hash": "63a36aabd89c3959f44a76b73a956ac5ed22759d95c928909eef2ecc73e37eb4",
     "title": "県政情報・統計 | 石川県",
-    "fetched_at": "2026-12-09",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kensei_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html": {
@@ -4566,9 +4566,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/shisetsu_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/shinchaku/index.html": {
-    "hash": "f3dc6f8c07c86e165e5042f5cb8e8ceed78dff4d87afabf66cacd11f5ebb262f",
+    "hash": "f3a241d30cdf76fb9c72202154459766fd8af135093e4d0004f1fa3e35c3a232",
     "title": "新着情報 | 石川県",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/shinchaku_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/cgi-bin/event_cal_multi/calendar.cgi": {
@@ -4590,9 +4590,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/jigyosha.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_jisseki.html": {
-    "hash": "fc46e030c2187d9be0da295ad995860f84cfcb630b3a35d25c83b3c7c7f206dd",
+    "hash": "612082fce383466b32e1c6f45918eeecbd3ab51eaab70008d8413b1239b9e732",
     "title": "なりわい再建支援補助金の実績報告について | 石川県",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_nariwai_jisseki.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_extension.html": {
@@ -4728,9 +4728,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_hisai_attention.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_rishihokyu.html": {
-    "hash": "fc3907a4a0cbff4d7a7d80529e6aab5d987602886dd2753397770ef581678eed",
+    "hash": "810e15a8be5871274d6a755fcd0ee6ee9754b9172947c5a169e53e88582d9f73",
     "title": "石川県なりわい再建資金利子補給補助金 | 石川県",
-    "fetched_at": "2026-12-02",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_nariwai_rishihokyu.html.md"
   },
   "https://www.city.suzu.lg.jp/soshiki/7/16267.html": {
@@ -4752,9 +4752,9 @@
     "file": "data/collected/www.town.noto.lg.jp/kakuka_1009_gyomu_9_2_1284.html.md"
   },
   "https://www.city.nanao.lg.jp/sangyou-s/nariwaisaisei.html": {
-    "hash": "7d2e402cd1364222315a7a637a77f874b54d6acd41b57f0a464cc303c5aa0382",
+    "hash": "a2e2f69f3ff0f87211ed38c123c9f233b4544b7eb6036fec57159e65598087fe",
     "title": "七尾市なりわい再生支援補助金／七尾市",
-    "fetched_at": "2026-11-20",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.city.nanao.lg.jp/sangyou-s_nariwaisaisei.html.md"
   },
   "https://www.town.shika.lg.jp/page/2131.html": {
@@ -4788,63 +4788,63 @@
     "file": "data/collected/www.city.komatsu.lg.jp/soshiki_1018_oshirase_16432.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/index.html": {
-    "hash": "c1e16419598978cf3e79d725d68ba0bdcc266f9d5c2911740a1a94600e0d2c48",
+    "hash": "6bf57bf621cbdf68e4478a143a1a971323e3faedb29ceeea0ba1ff05d8662cc9",
     "title": "商工労働部経営支援課 | 石川県",
-    "fetched_at": "2026-11-16",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/jishin/kigyou.html": {
-    "hash": "80ce12503ebc5e9d78b35af7b416739db957e5846854152403f7a79b55c79e0a",
+    "hash": "8ccd21c1d24a4749ed72a962a5c7395c6da1b21d87afbea50175845507c8ed21",
     "title": "起業促進補助金 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_jishin_kigyou.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/r8ooamehojyo.html": {
-    "hash": "5adc69be2702d020270896789b9e8f8de0f98cfaf7f7c2819420d7e449f3452b",
+    "hash": "ff930b70c2becba9668553e10a9bc9c18e2984714cb21b72d17ffd3d57ca96d0",
     "title": "R8.8大雨被災事業者再建支援補助金 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_r8ooamehojyo.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/baseup.html": {
-    "hash": "7cd44790b3a975afef714cbee9569e7c3836a55fd8e4f7d3580c0a7b799db350",
+    "hash": "a49ff4b3e612506f64a1a5c22e935672d4aeaaf01c8f0f9026a1f5bfaa3f58a1",
     "title": "賃上げ事業者支援センター | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_baseup.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/jishin/eigyousaikai.html": {
-    "hash": "733c8bbde4cefd511ab7f03a613fd5ac58eaa5804a869c2aabee7759b79814ac",
+    "hash": "af008ae8d72b8883ef3376afb50abc50157dfff356c4c87adc2a99b2f1ceec97",
     "title": "営業再開支援補助金 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_jishin_eigyousaikai.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/hisai_shotengai.html": {
-    "hash": "9a8ad5399b9ae5bff6286827879f958ba17048e2297b183eed64f5aebd9a7e1a",
+    "hash": "8bcc0e241215a19f5b1166ee1e09a340cf714bd3d77983cc461c4b542842c08c",
     "title": "商店街にぎわい創出事業補助金 | 石川県",
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_hisai_shotengai.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/20260828_soudan.html": {
-    "hash": "641220a3ae15301f01561a9abb89925d93ca767115b7a94de7f591dc1793ea5f",
+    "hash": "03328468eb58688fdcd731a6a17d1d507688d0416657150ca79c9b06763f4b77",
     "title": "令和8年8月27日からの大雨に伴う災害に関する特別相談窓口の設置 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_20260828_soudan.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/jishin/challenge.html": {
-    "hash": "b2cf52fc4f1da7aeb5bf6d150a321d66fe032986823aa37f61345e34f8b148f3",
+    "hash": "27d7a184afefc46601a2f3a2765291370154b5c39bbbdf3d3d82e0876c09a32e",
     "title": "チャレンジ支援補助金 | 石川県",
-    "fetched_at": "2026-11-11",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_jishin_challenge.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/syoukei.html": {
-    "hash": "869b435e45afe9953bf8f54f5efd17b62f881ec8ffb4214f131c46c2df3ab5b7",
+    "hash": "6920325fb01b3aa1ca94aa4bfe55e9610bd2748b190d816da988b7995580bf53",
     "title": "事業承継に関する支援・相談窓口について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_syoukei.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/chuutou_seminar.html": {
-    "hash": "000efbf279bf82f523f4a10d1ea9d632d192cf02c4ffd32129801953b1a09a9d",
+    "hash": "1fd71e71e07be4162eee690bda782a5d5107fedc76e789916a13736fa72259b9",
     "title": "中東情勢セミナー | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_chuutou_seminar.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/tenjikan/keieishien/soudan_madoguchi_zentoshin.html": {
@@ -4932,81 +4932,81 @@
     "file": "data/collected/www.chusho.meti.go.jp/koukai_hojyokin_saitaku_2026_dl_261105001.pdf"
   },
   "https://www.pref.ishikawa.lg.jp/tenjikan/keieishien/20220408.html": {
-    "hash": "265efd3af7e75ee43f9ad0564e7ea6700217022d7c4fae9ccb819808ac69e960",
+    "hash": "97bcf912c9f9480a72b2f0d864c850973dbfaf50bfb0451b4510554d31d92c07",
     "title": "中東・ウクライナ情勢や原油・原材料価格高騰に関する相談窓口の設置について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/tenjikan_keieishien_20220408.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/r6densan-hojokin.html": {
-    "hash": "3a4913df6e768e39534586feca0e7223f2ddab0f06f8c1e3fde7817d1a273856",
+    "hash": "ab1378497467a6e320547eb730acb565223aeb31d93986da4181212c567f75ec",
     "title": "令和６年能登半島地震における「石川県伝統工芸事業者再建支援事業費補助金」のご案内 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_r6densan-hojokin.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/zigyousyokei_enkatsuka_hojokinr5.html": {
-    "hash": "52e79d63482099a2dcef14b0c93c2ee289ce051bcb968f188f262a61a8eadffa",
+    "hash": "0a38910823d103ad818633df2a299eaf14d4294eff08d4fb1d84a567e84887f1",
     "title": "事業承継円滑化補助金について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_zigyousyokei_enkatsuka_hojokinr5.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/kinyuu/sekiyu_jouhou.html": {
-    "hash": "baaaef56b934a99811d14df4e700016cb0f3a34114b5edf8659aea629a8669ac",
+    "hash": "13cf10ec04375aad23b466a150e54a0d6667c0db941c693e97a26b812149a274",
     "title": "「燃料油や石油由来の化学品・製品等の供給に関する情報提供」の受付について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_kinyuu_sekiyu_jouhou.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/j-syoukei/index.html": {
-    "hash": "8e23534b3ea13f5cc5db1916427b11cdd0ad865290a728cecd0d65c0f77a6f0e",
+    "hash": "4eb3497e63bf7a6120b4ed41635e0addd89f880f9da081e47d9ac2c76440537c",
     "title": "経営承継円滑化法に基づく支援制度（事業承継税制、金融支援など） | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_j-syoukei_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/jigyoukeizokuryokukyoukashienkeikaku.html": {
-    "hash": "a476356a3979078c2b7c36a63934ae35114d10132ca05a8874852a2a193d57b9",
+    "hash": "445e6daf7ebbf44b215b75e668b5446712fc181fd761938ee913bc2b50ba1214",
     "title": "小規模事業者支援法に基づく「事業継続力強化支援計画」について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_jigyoukeizokuryokukyoukashienkeikaku.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/jishin/zizokuka.html": {
-    "hash": "c18608d02b312cfa6e8d4e6e3c9e905f38d701541292e1cdc1b6878eddce6a81",
+    "hash": "08b605eb23c8d62888b0b24e0603c0a83cf2dddf4c98256ef83a1e960228b435",
     "title": "小規模事業者事業継続支援補助金 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_jishin_zizokuka.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/kinyuu/beikokukanzei.html": {
-    "hash": "0dac38abec2123f84edabeffff351c7afe7c94045fb5bf360983c3d9d54940c1",
+    "hash": "564c4f6837efe6e5cfdd90d4038b4963263a958e930a94e3f614ae4d45bf9b0d",
     "title": "米国関税措置の影響を受けている事業者への資金繰り支援について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_kinyuu_beikokukanzei.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/kinyuu/kikin.html": {
-    "hash": "6971fe593c8548ea1a35f6a7546f6af4d8dc635ff215b83256c3ec5c63b8c57a",
+    "hash": "d3a9b632a6e5a27afd444dc0f01f90ff34ed3493d6872a74284700b823973e1a",
     "title": "石川県新型コロナウイルス感染症対応中小企業金融支援基金について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_kinyuu_kikin.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/r6chusyo_jizokuka.html": {
-    "hash": "dd8d413c026b9f9f7a0a36edeb395abd8eb5672a59c7e9a126446b3d31895a95",
+    "hash": "a37928d263a3a0a1a7c04b7289cffef7d3e3ca756b395ffde78b146cde82a244",
     "title": "中小企業者持続化補助金（災害支援枠）について | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_r6chusyo_jizokuka.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/ooame.html": {
-    "hash": "ca5c22c2c4f2dd4fec9227fea745c4cb5a30b2e8c1e3d2f60521ea84b62075c9",
+    "hash": "08eee36dbc03f63a86d05ae9fa8151b68a6de688c990a6472a524dfc68a69186",
     "title": "R7.8大雨被災事業者再建支援補助金 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_ooame.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/tetuzuki/kyodo10.html": {
-    "hash": "45d9486d9681f41691bcb43ecbd7bba050d98c56322504420163b66f342964fa",
+    "hash": "03e6c24e5df99be883ab47c7e0d0871ab6be462d5516433acac5e452d3920aed",
     "title": "協同組合に関する責任共済等の事業を行う組合等の余裕金の運用の認可（中小企業等協同組合法） | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_tetuzuki_kyodo10.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/bannsousien.html": {
-    "hash": "9e8e152fb132ed2a1e7e1a40c3adf63fc1e0142d24c4a6c861fea49a523d4b44",
+    "hash": "10c556282a72b34497d83c6746d0e1cb92438cb77025417991f7d26e4d47c3aa",
     "title": "中小企業庁等との伴走支援に関する連携協定 | 石川県",
-    "fetched_at": "2026-11-13",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_bannsousien.html.md"
   },
   "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/261116001.html": {
@@ -5064,9 +5064,9 @@
     "file": "data/collected/www.ipa.go.jp/security_sme_shien_list.html.md"
   },
   "https://www.ipa.go.jp/security/support/incident-support.html": {
-    "hash": "3448eee2703347e447d4d4596cea68fc3d259a7f851fa0be23ac25dd40fce523",
+    "hash": "470a62925ffcf4b7417070d6868e904f4f0b5b715360edd52d32373fcb098c02",
     "title": "不正アクセス対策特設サイト | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
-    "fetched_at": "2026-12-08",
+    "fetched_at": "2026-12-10",
     "file": "data/collected/www.ipa.go.jp/security_support_incident-support.html.md"
   },
   "https://mirasapo-plus.go.jp/wordpress/wp-content/uploads/2026/10/27160028/000006722.pdf": {
@@ -5122,5 +5122,77 @@
     "title": "「小規模事業者持続化補助金＜一般型・災害支援枠＞」について、第10次公募の採択事業者を決定しました | 中小企業庁",
     "fetched_at": "2026-12-08",
     "file": "data/collected/www.chusho.meti.go.jp/koukai_hojyokin_saitaku_2026_261207002.html.md"
+  },
+  "https://www.mhlw.go.jp/content/001778597.pdf": {
+    "hash": "ffcd05ffac22e1f66d5a88f6b9f05054411ebfe014242d6df64a2a47ef2c3dfe",
+    "title": "https://www.mhlw.go.jp/content/001778597.pdf",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.mhlw.go.jp/content_001778597.pdf"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_seminar.html": {
+    "hash": "0e06d394303f467b60a802ec4d5b7712cc02ab8cbe00bdfa7768e059a8bf177d",
+    "title": "石川県なりわい再建支援補助金説明会について | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_nariwai_seminar.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/20250808_soudan.html": {
+    "hash": "acbaa1279ba87cc889cd3303cf7df4f9a9166daa955f1541a798cb4f1f2a70cc",
+    "title": "低気圧と前線による大雨に伴う災害に関する特別相談窓口の設置 | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_20250808_soudan.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/tetuzuki/shotengai4.html": {
+    "hash": "4275b9326ba18b285a256fc595d61ac57f575b920bc2ef69d15dcba0cdbc43e8",
+    "title": "商店街振興組合等の定款変更の認可（商店街振興組合法） | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_tetuzuki_shotengai4.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/jigyo_keizoku.html": {
+    "hash": "1c44f68bb6a52dcb1ccb05d2f3435b28d7f3fee7dcc88d813852b6c675eb9251",
+    "title": "ＢＣＰ（事業継続計画）について | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_jigyo_keizoku.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/shougyou/kaimonoshien.html": {
+    "hash": "782ea05cc6515531a350da10d3460dcdc14dfa1761e12a52ea2dd52c85605774",
+    "title": "買物困難者対策に資する新たな流通事業コンテスト | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_shougyou_kaimonoshien.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/r6oamesoudan.html": {
+    "hash": "b3f883c3bd2b56e97d5a7ec1d82d5a20d6d7cbe0c10105dbb729cb6fb74eb76a",
+    "title": "低気圧と前線による大雨に伴う災害に関する特別相談窓口の設置 | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_r6oamesoudan.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/shougyou/20220421.html": {
+    "hash": "48619942abc96fa60f734ffb27e77525caeb58d5a33346c73e967e1779693cfc",
+    "title": "石川県民飲食店応援食事券事業について | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_shougyou_20220421.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/jigyo_fukkatsu.html": {
+    "hash": "2c552a81f6007fce4e4799c5fff384069fa8364ccf6ee8a675aaf291516982f8",
+    "title": "石川県事業復活支援金のご案内 | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_jigyo_fukkatsu.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/getuji/getuji.html": {
+    "hash": "67db32c1002947a4c6ab6339e4c811ba97f03d6944a54638577207b78b6e6a9f",
+    "title": "石川県経営持続月次支援金について | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_getuji_getuji.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/hisai_seminar24029_14.html": {
+    "hash": "69afbd4f58e2a1663f91537464373fd636fa4b8f133a19da461bb489946434ca",
+    "title": "令和6年（2024年）能登半島地震に係る事業者支援施策説明会の開催について（随時更新） | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_hisai_seminar24029_14.html.md"
+  },
+  "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/fund.html": {
+    "hash": "dec00de3cd24203e514f1c9e8436928548bcc79e29ec8fd8457ffde8b76eb1c5",
+    "title": "「能登半島地震復興支援ファンド」の設立及び「能登産業復興相談センター」の開設について | 石川県",
+    "fetched_at": "2026-12-10",
+    "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_keieishien_fund.html.md"
   }
 }

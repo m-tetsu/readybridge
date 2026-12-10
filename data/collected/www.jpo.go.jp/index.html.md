@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "f8a2bac16e648c2ff3ab7233fb24d7d9a3e3d9c599b571f3ea2a9a0d073b6a4d"
-fetched_at: "2026-12-09"
+content_hash: "d9b682455c0954fa342b307dbb5de169c65a6fe3e75a4c8b63dfa63590e80044"
+fetched_at: "2026-12-10"
 ---
 特許庁
 
@@ -703,7 +703,7 @@ JPOちゅーぶ初の海外進出！DE&Iはいかにイノベーションを生�
 JICAとの協力の下、ベトナム国家知的財産庁（IP Viet Nam）の特許審査官に審査実務研修を対面形式で実施しました
 
 最近の動き
-第12回意匠五庁（ID5）年次会合が開催されました
+「つながる特許庁in KANSAI／関西ビジネス知財フォーラム2026」を開催しました！
 
 イベント情報
 

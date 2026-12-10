@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "c4a32c0d4c09fc19de6e9cfa12c23c0dcd221980613097da08838b378de476b3"
-fetched_at: "2026-12-09"
+content_hash: "66162dedd08b7b32a966eac11099c8293df40d440555891809cc7332e98cd109"
+fetched_at: "2026-12-10"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月10日
+「いしかわ森林環境基金事業の取組成果と今後の方向性（中間とりまとめ）」に関するご意見の募集について
+
 12月9日
 いしかわ版里山づくりISO
 
@@ -96,9 +99,6 @@ C
 
 12月7日
 浄化槽工事業について
-
-12月7日
-環境アセスメントの手続き状況
 
 新着情報一覧
 新着情報RSS

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "5700fccff3a2b2adaf5bd74505e3fb29de2ca783abbf6a91506eb2e84e265e90"
-fetched_at: "2026-12-04"
+content_hash: "ee801531d30c554ccd0994010a51aa228c2b7605558b2e70432b9f3935576973"
+fetched_at: "2026-12-10"
 ---
 特別相談窓口
 
@@ -135,6 +135,10 @@ RSS
 
 お知らせ
 
+2026年12月10日
+
+「沖縄地域PPP/PFIプラットフォーム 第20回セミナー」を開催しました
+
 2026年12月03日
 
 「第10回 公庫・市町村パートナーシップ推進会議」を開催しました
@@ -150,10 +154,6 @@ RSS
 2026年11月19日
 
 「沖縄地域PPP/PFIプラットフォーム 第2回PPP実践講座」のご案内
-
-2026年11月13日
-
-「沖縄公庫フォーラム2026」を開催（当日の動画もご覧になれます）
 
 お知らせ一覧
 RSS

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "c5121e01712f5ad0047a4015e60ab9843b34a574062274aed7514cf017f397fc"
-fetched_at: "2026-12-08"
+content_hash: "63ddf805da236650a20c227d1b28751de0b14014883ee21f1b25bd334c8d215a"
+fetched_at: "2026-12-10"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月10日
+令和9年度研修生入学選考試験結果
+
 12月8日
 千里浜なぎさドライブウェイ交通規制情報
 
@@ -96,9 +99,6 @@ C
 
 12月3日
 きらめく！アート展
-
-12月3日
-「きらめく！アート展」周知用チラシデータ
 
 新着情報一覧
 新着情報RSS

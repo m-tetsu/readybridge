@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "86711749c844c6660fbd31024c9c40432baa330b8f429ea40c17ce845c31a1fa"
-fetched_at: "2026-12-09"
+content_hash: "21f4eeda9da6ebe6e83c2a12a9c770c0c1af54d4bc399ac527874b2d8bde3401"
+fetched_at: "2026-12-10"
 ---
 石川県
 
@@ -89,6 +89,9 @@ C
 入学希望の方へ（保育学科）
 
 12月9日
+教育委員会生涯学習課
+
+12月9日
 講師等募集案内
 
 12月9日
@@ -96,9 +99,6 @@ C
 
 12月9日
 安心こども基金（旧：保育環境整備基金）の執行状況について
-
-12月9日
-石川県立学校臨時的任用実習助手・寄宿舎指導員募集案内
 
 新着情報一覧
 新着情報RSS
