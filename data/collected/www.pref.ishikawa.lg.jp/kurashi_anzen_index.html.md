@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "a47b3d41003c26ef8b84c063d09e1b815727799caaab46f17ac1fd9e1b6189bb"
-fetched_at: "2026-12-09"
+content_hash: "eda77a479cd67f261a2fc829538f5d141afa6407f68fe028930ae8dba6f542e1"
+fetched_at: "2026-12-11"
 ---
 石川県
 
@@ -85,11 +85,11 @@ C
 
 新着情報
 
-12月8日
-令和6年能登半島地震・奥能登豪雨復興祈念シンポジウム
+12月10日
+令和8年（2026年）8月大雨に係る災害義援金の受付について
 
 12月8日
-令和8年（2026年）8月大雨に係る災害義援金の受付について
+令和6年能登半島地震・奥能登豪雨復興祈念シンポジウム
 
 12月8日
 「冬トクキャンペーン」（12/1～2/28）

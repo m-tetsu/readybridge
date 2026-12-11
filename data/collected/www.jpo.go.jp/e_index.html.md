@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "c437e887be1ae97d96d9c3b97975a35914a98a5fe87e0753e7c2a85fa92dd445"
-fetched_at: "2026-12-09"
+content_hash: "8bab09e25169e7a0561c0f0ee6dd6fda1b5c5f410e35db3bfd22952293b6a31b"
+fetched_at: "2026-12-11"
 ---
 JAPAN PATENT OFFICE
 
@@ -226,6 +226,9 @@ More
 More
 
 Pickup News
+JPO-MOIP Examiner Exchange Program Held
+
+Pickup News
 JPO Participates in the Five Trademark Offices (TM5) Annual Meeting
 
 Pickup News
@@ -236,9 +239,6 @@ JPO Provided IP Viet Nam Examiners with Face-to-Face Examination Practice Traini
 
 Pickup News
 12th ID5 Annual Meeting Concludes Successfully
-
-Pickup News
-The JPO Commissioner Gave a Speech at the IPBC Asia
 
 PR & Social Media
 

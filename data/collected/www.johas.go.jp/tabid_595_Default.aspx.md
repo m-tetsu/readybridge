@@ -6,12 +6,16 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "764363bee880fdcf6feab84ecf19fc0fb5d8e1570dd3f2446faf62ad7ee9e15c"
-fetched_at: "2026-12-08"
+content_hash: "5b7cf4822585b9f6a1cb2a520e10ab58222da564874d35946c424f96f108fda0"
+fetched_at: "2026-12-11"
 ---
 > 
 
 お知らせ
+
+2026.12.11
+
+2027年度（令和9年4月1日付）新規採用事務職員に係る第３期募集について
 
 2026.12.07
 
@@ -88,10 +92,6 @@ fetched_at: "2026-12-08"
 2026.08.14
 
 令和８年熊本地震に係るクラウドファンディングの開始について
-
-2026.08.07
-
-「令和８年度両立支援コーディネーター基礎研修」第2回研修申込を終了しました
 
 1234…34 
 

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "21f4eeda9da6ebe6e83c2a12a9c770c0c1af54d4bc399ac527874b2d8bde3401"
-fetched_at: "2026-12-10"
+content_hash: "50b690f6d906b7b35a562f7cb6fddf46109767b301191cf53261801eb0229e33"
+fetched_at: "2026-12-11"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月11日
+子どもの居場所づくり
+
 12月9日
 入学希望の方へ（保育学科）
 
@@ -96,9 +99,6 @@ C
 
 12月9日
 教育委員会会議
-
-12月9日
-安心こども基金（旧：保育環境整備基金）の執行状況について
 
 新着情報一覧
 新着情報RSS

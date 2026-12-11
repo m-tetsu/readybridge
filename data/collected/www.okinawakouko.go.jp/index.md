@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "ee801531d30c554ccd0994010a51aa228c2b7605558b2e70432b9f3935576973"
-fetched_at: "2026-12-10"
+content_hash: "e6fdc942ecdf56ea4c4d530499f62e60f73f94910a756080499e39c68efa29d0"
+fetched_at: "2026-12-11"
 ---
 特別相談窓口
 
@@ -135,6 +135,10 @@ RSS
 
 お知らせ
 
+2026年12月11日
+
+商工会議所・商工会において「出張融資相談会」を開催
+
 2026年12月10日
 
 「沖縄地域PPP/PFIプラットフォーム 第20回セミナー」を開催しました
@@ -150,10 +154,6 @@ RSS
 2026年11月26日
 
 北部支店旧店舗の売却について
-
-2026年11月19日
-
-「沖縄地域PPP/PFIプラットフォーム 第2回PPP実践講座」のご案内
 
 お知らせ一覧
 RSS

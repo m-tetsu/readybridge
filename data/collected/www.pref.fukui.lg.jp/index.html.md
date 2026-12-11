@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "18d9e2ed015bcd4dc98473fc816adf60ef2be4c234b5ee0689537a4a6f642c87"
-fetched_at: "2026-12-10"
+content_hash: "637cbb36aea9e10e8fb8ed6a7ca8b573bd1fd00048bbc1dc0b91472c2098c354"
+fetched_at: "2026-12-11"
 ---
 注目キーワード
 
@@ -150,10 +150,6 @@ RSS
 2026年12月4日
 
 県有財産の一般競争入札による売払いについて（令和９年２月 大阪市住吉区）
-
-2026年12月3日
-
-令和８年 年末の交通安全県民運動
 
 新着情報一覧を見る
 

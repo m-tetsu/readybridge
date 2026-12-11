@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "600e7dd5282c8f2f456471514cb4bb3f460edc136454d5133c90b7da5d1b31b5"
-fetched_at: "2026-12-10"
+content_hash: "618afcc739d2d02e112a1d8ea3bea31fb33c6b56a9a29315ac219a82804e1f6c"
+fetched_at: "2026-12-11"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
-12月10日
-石川県なりわい再建支援補助金
+12月11日
+石川県の有機農産物認証制度
 
-12月9日
-活動日程
+12月11日
+国際ビジネスサポートデスク INTERNATIONAL BUSINESS SUPPORT DESK
 
-12月9日
-令和8年度冬季獣医系大学進学セミナーの実施について
+12月11日
+シンガポール駐在員便り―目次
 
-12月9日
-労働・雇用一般
+12月11日
+七尾湾情報
 
-12月9日
-石川県最低賃金の改正について
+12月11日
+【参加事業者募集】将来像を起点に考える 持続的成長を目指す経営戦略 ～経営デザインシートを活用した伴走型ワークショップ～
 
 新着情報一覧
 新着情報RSS
