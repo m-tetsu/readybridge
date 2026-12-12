@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "637cbb36aea9e10e8fb8ed6a7ca8b573bd1fd00048bbc1dc0b91472c2098c354"
-fetched_at: "2026-12-11"
+content_hash: "c4326b08105c8b014190975ae22e822b19dc890ce758ec9c446dc27a0868947b"
+fetched_at: "2026-12-12"
 ---
 注目キーワード
 
@@ -146,10 +146,6 @@ RSS
 2026年12月7日
 
 「えちぜん鉄道交通圏地域公共交通計画（案）」に関する県民パブリックコメントの募集
-
-2026年12月4日
-
-県有財産の一般競争入札による売払いについて（令和９年２月 大阪市住吉区）
 
 新着情報一覧を見る
 

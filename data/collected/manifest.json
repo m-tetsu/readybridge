@@ -864,9 +864,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/saigai_202401jishin-mokutekibetsu.html.md"
   },
   "https://www.pref.fukui.lg.jp/index.html": {
-    "hash": "637cbb36aea9e10e8fb8ed6a7ca8b573bd1fd00048bbc1dc0b91472c2098c354",
+    "hash": "c4326b08105c8b014190975ae22e822b19dc890ce758ec9c446dc27a0868947b",
     "title": "ホーム | 福井県ホームページ",
-    "fetched_at": "2026-12-11",
+    "fetched_at": "2026-12-12",
     "file": "data/collected/www.pref.fukui.lg.jp/index.html.md"
   },
   "https://www.pref.niigata.lg.jp/sec/kikitaisaku/240101jishin.html": {
@@ -906,9 +906,9 @@
     "file": "data/collected/www.jfc.go.jp/n_finance_search_sogyo_tokurei_m.html.md"
   },
   "https://www.mhlw.go.jp/index.html": {
-    "hash": "96a187c8e6df24e6ff9c83ebd3db5366c49d7be2c68d43200ba47ca4d55c1b81",
+    "hash": "b56b7fca4c8628ad35b7deaf109b457f65a8cd26dde4848395f44096cb271c74",
     "title": "ホーム｜厚生労働省",
-    "fetched_at": "2026-12-11",
+    "fetched_at": "2026-12-12",
     "file": "data/collected/www.mhlw.go.jp/index.html.md"
   },
   "https://www.mhlw.go.jp/stf/seisakunitsuite/index.html": {
@@ -2964,9 +2964,9 @@
     "file": "data/collected/www.jpo.go.jp/system_patent_pct_tetuzuki_yusenken_kaifuku.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/index.html": {
-    "hash": "617e2fd798bc068edf07405adac27a6bb23a01e4dc403019cab19db665d1ae24",
+    "hash": "aba7e046cc977e81bf6549060d1204db0f142b24fc4206ca7709964520847463",
     "title": "石川県ホームページ",
-    "fetched_at": "2026-12-11",
+    "fetched_at": "2026-12-12",
     "file": "data/collected/www.pref.ishikawa.lg.jp/index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html": {
@@ -4524,9 +4524,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/shigoto_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kensei/index.html": {
-    "hash": "8c69caae33121555c73c6d3caa76e2d8886a416c5a5ae668bdb84e3ad83552e6",
+    "hash": "80d93904c43b66716d563677847a030339de1a5dfebca5ac84b14981ea4a6031",
     "title": "県政情報・統計 | 石川県",
-    "fetched_at": "2026-12-11",
+    "fetched_at": "2026-12-12",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kensei_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html": {
