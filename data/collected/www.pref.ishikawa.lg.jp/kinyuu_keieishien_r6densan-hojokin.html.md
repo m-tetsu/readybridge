@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "ab1378497467a6e320547eb730acb565223aeb31d93986da4181212c567f75ec"
-fetched_at: "2026-12-10"
+content_hash: "23e6e0d99cc1093a5e22a5ff0ee826afaf1e1f7e998ee97a56c78c6e5d3120f9"
+fetched_at: "2026-12-14"
 ---
 石川県
 
@@ -142,8 +142,8 @@ densan@pref.ishikawa.lg.jp
 
 商工労働部経営支援課
 
-石川県なりわい再建支援補助金
 起業促進補助金
+石川県なりわい再建支援補助金
 賃上げ事業者支援センター
 チャレンジ支援補助金
 営業再開支援補助金

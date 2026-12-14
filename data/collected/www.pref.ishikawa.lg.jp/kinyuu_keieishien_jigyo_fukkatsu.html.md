@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "2c552a81f6007fce4e4799c5fff384069fa8364ccf6ee8a675aaf291516982f8"
-fetched_at: "2026-12-10"
+content_hash: "068e1a69054374ecd270a4aa57cb6fa513b018c6758ed83dc64be09f8968eb5e"
+fetched_at: "2026-12-14"
 ---
 石川県
 
@@ -133,8 +133,8 @@ C
 
 商工労働部経営支援課
 
-石川県なりわい再建支援補助金
 起業促進補助金
+石川県なりわい再建支援補助金
 賃上げ事業者支援センター
 チャレンジ支援補助金
 営業再開支援補助金

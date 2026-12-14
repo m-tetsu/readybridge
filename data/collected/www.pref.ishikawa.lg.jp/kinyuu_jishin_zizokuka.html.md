@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "08b605eb23c8d62888b0b24e0603c0a83cf2dddf4c98256ef83a1e960228b435"
-fetched_at: "2026-12-10"
+content_hash: "cff823d2ac27c3b6169ed382593c0912c0efea8f0a0c4402f76a87488211eeac"
+fetched_at: "2026-12-14"
 ---
 石川県
 
@@ -164,8 +164,8 @@ https://www.shokokai.or.jp/jizokuka_r1h/noto/（外部リンク）（商工会�
 
 商工労働部経営支援課
 
-石川県なりわい再建支援補助金
 起業促進補助金
+石川県なりわい再建支援補助金
 賃上げ事業者支援センター
 チャレンジ支援補助金
 営業再開支援補助金

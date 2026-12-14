@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "1fd71e71e07be4162eee690bda782a5d5107fedc76e789916a13736fa72259b9"
-fetched_at: "2026-12-10"
+content_hash: "b6b74a74a9e5ae9a4ec320755d91ef4ed74fbdca0accd33f2fa78ef282ac6e72"
+fetched_at: "2026-12-14"
 ---
 石川県
 
@@ -130,8 +130,8 @@ TEL 076-263-1157
 
 商工労働部経営支援課
 
-石川県なりわい再建支援補助金
 起業促進補助金
+石川県なりわい再建支援補助金
 賃上げ事業者支援センター
 チャレンジ支援補助金
 営業再開支援補助金

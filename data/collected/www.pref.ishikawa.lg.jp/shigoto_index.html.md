@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "618afcc739d2d02e112a1d8ea3bea31fb33c6b56a9a29315ac219a82804e1f6c"
-fetched_at: "2026-12-11"
+content_hash: "6caa9ee157cdbd4bb2b76176307af1ed01222191413d026c2d3b3950b0fa33dc"
+fetched_at: "2026-12-14"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
-12月11日
-石川県の有機農産物認証制度
+12月14日
+起業促進補助金
 
-12月11日
-国際ビジネスサポートデスク INTERNATIONAL BUSINESS SUPPORT DESK
+12月14日
+起業促進補助金の交付決定について
 
-12月11日
-シンガポール駐在員便り―目次
+12月14日
+いしかわ障害者雇用推進カンパニー（障害者就労支援事業所）紹介
 
-12月11日
-七尾湾情報
+12月14日
+内職情報のご案内
 
-12月11日
-【参加事業者募集】将来像を起点に考える 持続的成長を目指す経営戦略 ～経営デザインシートを活用した伴走型ワークショップ～
+12月14日
+要経験の内職情報
 
 新着情報一覧
 新着情報RSS

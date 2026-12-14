@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "8d522435ca95862d4eae75c5b8509f8314ce1a73a8eb0e2433f570a7e22c8c8c"
-fetched_at: "2026-12-10"
+content_hash: "980cab4e4ae302f7081af8e5cc22e1ac28b0cab9eaf759429beabe3521bbc18d"
+fetched_at: "2026-12-14"
 ---
 日本の防災をかえていく。
 
@@ -57,6 +57,7 @@ fetched_at: "2026-12-10"
 
 新着情報一覧
 
+12月14日公表「フェーズフリー等促進検討会(第３回)」を開催します（PDF形式：466KB）
 12月07日公表防災局の業務の在り方に関する検討会（第３回）の開催について（PDF形式：515KB）
 12月03日公表「令和８年８月千葉豪雨等を踏まえた内水氾濫対策検討会(第４回)」を開催します（PDF形式：639KB）
 12月01日公表第１回「国際防災協力に関する関係省庁連絡会議」を開催します（PDF形式：414KB）

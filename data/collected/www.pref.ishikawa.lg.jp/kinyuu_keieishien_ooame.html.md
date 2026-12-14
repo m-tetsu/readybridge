@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "08eee36dbc03f63a86d05ae9fa8151b68a6de688c990a6472a524dfc68a69186"
-fetched_at: "2026-12-10"
+content_hash: "6040bb1aaf8cfd8c317646442bd02ab47b2fc7a904d6483d113af0f34ef94a5e"
+fetched_at: "2026-12-14"
 ---
 石川県
 
@@ -189,8 +189,8 @@ R7年8月大雨被災事業者が活用できる補助制度
 
 商工労働部経営支援課
 
-石川県なりわい再建支援補助金
 起業促進補助金
+石川県なりわい再建支援補助金
 賃上げ事業者支援センター
 チャレンジ支援補助金
 営業再開支援補助金
