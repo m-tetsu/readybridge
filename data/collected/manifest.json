@@ -624,9 +624,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/shogyo_shogyo_2024_240617kino_fukugo.html.md"
   },
   "https://www.chusho.meti.go.jp/kinyu/sefu_net_4gou.html": {
-    "hash": "f2c8c7fa62435c4748c0dda5e731f7068db5d53bb8fc03c0cb2d441c3fa5f3d4",
+    "hash": "3a0b94114b3f755b2efd31da270366ab5562557e6d5141b95d88a67d424799e6",
     "title": "セーフティネット保証制度(4号:突発的災害(自然災害等)) | 中小企業庁",
-    "fetched_at": "2026-11-02",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.chusho.meti.go.jp/kinyu_sefu_net_4gou.html.md"
   },
   "https://www.chusho.meti.go.jp/shogyo/shogyo/2024/240607kino_fukugo.html": {
@@ -864,9 +864,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/saigai_202401jishin-mokutekibetsu.html.md"
   },
   "https://www.pref.fukui.lg.jp/index.html": {
-    "hash": "c4326b08105c8b014190975ae22e822b19dc890ce758ec9c446dc27a0868947b",
+    "hash": "9f6315d0d0acd8daf3bb1ddd6cddd0be8baa37397f04f6c685285391edac9a4b",
     "title": "ホーム | 福井県ホームページ",
-    "fetched_at": "2026-12-12",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.fukui.lg.jp/index.html.md"
   },
   "https://www.pref.niigata.lg.jp/sec/kikitaisaku/240101jishin.html": {
@@ -906,9 +906,9 @@
     "file": "data/collected/www.jfc.go.jp/n_finance_search_sogyo_tokurei_m.html.md"
   },
   "https://www.mhlw.go.jp/index.html": {
-    "hash": "3c36f1858014a86b03448354409d9862ab91eea61a8826921d7a4d4432e0e503",
+    "hash": "7cc4cac320386c6c2246f77a74f55835fb77cee2c39cadf80f377e50874c00c4",
     "title": "ホーム｜厚生労働省",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.mhlw.go.jp/index.html.md"
   },
   "https://www.mhlw.go.jp/stf/seisakunitsuite/index.html": {
@@ -1422,9 +1422,9 @@
     "file": "data/collected/www.mhlw.go.jp/content_001264285.pdf"
   },
   "https://www.otit.go.jp/": {
-    "hash": "1c443e97242103522cfcba264e40bc34c47bd1f636050372d18d4a513bcdf911",
+    "hash": "156f0c8cf9a71c4ffa1e8dbcf297dd7a032fef6167bb71489cca7d5a29e6da32",
     "title": "外国人技能実習機構",
-    "fetched_at": "2026-12-11",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.otit.go.jp/index.md"
   },
   "https://www.mhlw.go.jp/content/001196814.pdf": {
@@ -2964,9 +2964,9 @@
     "file": "data/collected/www.jpo.go.jp/system_patent_pct_tetuzuki_yusenken_kaifuku.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/index.html": {
-    "hash": "2ac1a73f42b9e5145edb163d8f7142d0c688184b121a7f7871d44a1fd2dceb6e",
+    "hash": "e5246caf03b7de96d84583b13bb76104303f852305d55188244d88faa95cad4a",
     "title": "石川県ホームページ",
-    "fetched_at": "2026-12-13",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html": {
@@ -2976,27 +2976,27 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinkyu_kanri.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html": {
-    "hash": "f2d714326b9113b565221e78e8530a381195b3f001fe4c902be23a8ccd68bae3",
+    "hash": "f5fd84724dbfbd16ef2d14f65f21d83474dc255e0148f91919b4c9b522252f20",
     "title": "防災・安全・安心 | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kurashi_anzen_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kurashi/index.html": {
-    "hash": "14eadcbfc8a5e59c5a72e0c66011e72f69d609bc3c7cddd24f6f39b42572eb5b",
+    "hash": "2b0ce2d3595a6fbca0ff0b704017baead02369a599abf7edbbdb50881ed02e2f",
     "title": "くらし・環境 | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kurashi_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html": {
-    "hash": "8125773e9a6977995b6cfb7b90580943fb1138ac44a30487f4c6c45f44d5dc67",
+    "hash": "8e05e670efa310d36a93c37539c4193e923d2d75e0999ab04aa329467c8791a1",
     "title": "教育・子育て | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kyoikukosodate_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html": {
-    "hash": "fc351140e49232699e4772cb087784a17b13763e6c10f7ea1352705352569505",
+    "hash": "b17932f4bfd6d11a39c6836d1afc78fb5f5d09d349f15a78cd85800a15f7c755",
     "title": "医療・福祉 | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/iryo_fukushi_index.html.md"
   },
   "https://www.chusho.meti.go.jp/saigai.html": {
@@ -3306,9 +3306,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/earthquake2011_download_110829NDC.pdf"
   },
   "http://www.okinawakouko.go.jp/": {
-    "hash": "e6fdc942ecdf56ea4c4d530499f62e60f73f94910a756080499e39c68efa29d0",
+    "hash": "44675475deec9dcc99dacde5a44db4a7983e27edebdc95f18c6a49bf7f791982",
     "title": "沖縄振興開発金融公庫",
-    "fetched_at": "2026-12-11",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.okinawakouko.go.jp/index.md"
   },
   "https://www.chusho.meti.go.jp/pamflet/g_book/h28/index.html": {
@@ -3444,9 +3444,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/kinyu_download_4gou_r8_0728saigai.pdf"
   },
   "https://www.chusho.meti.go.jp/kinyu/download/4gou_r8_0813saigai.pdf": {
-    "hash": "5b81f1cefbab1b3753171d83b9a888a679f122185ab3f4584b8c3d987a931010",
+    "hash": "6872b4319387bfa411b4f70b60cea664a626ec316ebeab493120bd47f06dcde2",
     "title": "https://www.chusho.meti.go.jp/kinyu/download/4gou_r8_0813saigai.pdf",
-    "fetched_at": "2026-10-10",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.chusho.meti.go.jp/kinyu_download_4gou_r8_0813saigai.pdf"
   },
   "https://www.chusho.meti.go.jp/kinyu/download/4gou_r8_0717saigai.pdf": {
@@ -3768,9 +3768,9 @@
     "file": "data/collected/www.river.go.jp/index.md"
   },
   "https://www.bousai.go.jp/index.html": {
-    "hash": "980cab4e4ae302f7081af8e5cc22e1ac28b0cab9eaf759429beabe3521bbc18d",
+    "hash": "8d40091a478721f11403474475422dc8c314435cf189154f4a782aee204a53e8",
     "title": "防災庁",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.bousai.go.jp/index.html.md"
   },
   "https://www.bousai.go.jp/oyakudachi/info_general.html": {
@@ -4512,21 +4512,21 @@
     "file": "data/collected/www.chusho.meti.go.jp/keiei_shokibo_2024_240411nariwai.pdf"
   },
   "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html": {
-    "hash": "b069f0ee84f2152a5c7a4381c070b6c459f23cde24181f80a88aab8e3887de68",
+    "hash": "1ff05bebf18e881a0534bbdb71b178d9a05c200e461e1cc87ccc30c9668e28cf",
     "title": "観光・文化・スポーツ | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kanko_koryu_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/shigoto/index.html": {
-    "hash": "6caa9ee157cdbd4bb2b76176307af1ed01222191413d026c2d3b3950b0fa33dc",
+    "hash": "f945ec664b379f71a96d2552ec692a47c38c22376015b9f58843da3ceaa0655b",
     "title": "しごと・産業 | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/shigoto_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kensei/index.html": {
-    "hash": "8267ad893ed4975e54b560b8e047d02f8b91f33f4e3a3e191e853e57cee684ce",
+    "hash": "9629afad5b4482dfdfb5d939cd991449307731859fc3eb9e6ef227bf568ae8c9",
     "title": "県政情報・統計 | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kensei_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html": {
@@ -4788,9 +4788,9 @@
     "file": "data/collected/www.city.komatsu.lg.jp/soshiki_1018_oshirase_16432.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/index.html": {
-    "hash": "5457b9ce0cb65e317a4d42e3b4cdb57b31b91bd12c7fa57567bc2ccd35029c87",
+    "hash": "4fe4e21ecb18d73b9b95e90bdc5a984db29a2edd12f5769ed2f0584f911bd582",
     "title": "商工労働部経営支援課 | 石川県",
-    "fetched_at": "2026-12-14",
+    "fetched_at": "2026-12-15",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinyuu_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinyuu/jishin/kigyou.html": {
