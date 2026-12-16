@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "1ff05bebf18e881a0534bbdb71b178d9a05c200e461e1cc87ccc30c9668e28cf"
-fetched_at: "2026-12-15"
+content_hash: "33cadc20f4fd02a926a3846c8da100c2f5281d487fe04b94bebbebc019a89caa"
+fetched_at: "2026-12-16"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月16日
+令和8年度後期古文書講座「近代の史料を読もう」（全2回）
+
 12月15日
 令和8年度テーマ展「刀鍛冶が開いた真宗道場―将監家次と正賢寺―」／「加賀本多家上屋敷を掘る」
 
@@ -96,9 +99,6 @@ C
 
 12月14日
 石川県文化財等災害復旧事業
-
-12月14日
-博物館登録の手続き等について
 
 新着情報一覧
 新着情報RSS

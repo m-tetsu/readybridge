@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "9f6315d0d0acd8daf3bb1ddd6cddd0be8baa37397f04f6c685285391edac9a4b"
-fetched_at: "2026-12-15"
+content_hash: "0d81142f35eb6d0c7c11e57edcea4ae9933c79778ba2a6047c551f3d25f2a329"
+fetched_at: "2026-12-16"
 ---
 注目キーワード
 
@@ -111,6 +111,14 @@ RSS
 県政情報
 
 「知りたいこと」を選択してください。
+2026年12月16日
+
+ＷＥＢ出願システムに関するお知らせ（随時情報提供）
+
+2026年12月12日
+
+【追加募集】「家事代行（お掃除代行）モニターキャンペーン」の参加者を募集しています！
+
 2026年12月10日
 
 「越前がに」の適切な表示について

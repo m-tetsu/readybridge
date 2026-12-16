@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "4591e62a22903c666ab4c699c14a9a2c0ad9611f22d817204b84a2f4a26ef7b7"
-fetched_at: "2026-12-11"
+content_hash: "f857b0b7a62183d2ce6b8105eaa980e9a2b93872627f93e87d56f21dfb99704c"
+fetched_at: "2026-12-16"
 ---
 特許庁
 
@@ -691,6 +691,9 @@ JPOちゅーぶ初の海外進出！DE&Iはいかにイノベーションを生�
 報道発表一覧を見る
 
 最近の動き
+フランス産業財産庁（INPI）と審査官協議を実施しました
+
+最近の動き
 韓国知識財産処（MOIP）と審査官協議を実施しました
 
 最近の動き
@@ -701,9 +704,6 @@ JPOちゅーぶ初の海外進出！DE&Iはいかにイノベーションを生�
 
 最近の動き
 インドネシアDGIP職員に対し、PCT受理官庁・国際調査機関業務に関する研修を実施しました
-
-最近の動き
-日韓・日中韓特許庁長官会合を開催しました
 
 イベント情報
 

@@ -6,12 +6,16 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "5b7cf4822585b9f6a1cb2a520e10ab58222da564874d35946c424f96f108fda0"
-fetched_at: "2026-12-11"
+content_hash: "bb3220f9ec8bf2ac0b327c242cd554fe6674ac1715e05a53ef7355b2ae28352d"
+fetched_at: "2026-12-16"
 ---
 > 
 
 お知らせ
+
+2026.12.16
+
+「令和８年度両立支援コーディネーター基礎研修」第4回研修申込を開始しました
 
 2026.12.11
 
@@ -88,10 +92,6 @@ fetched_at: "2026-12-11"
 2026.08.31
 
 「労働者健康安全機構中央治験審査委員会(第63回)会議の記録の概要」を掲載しました。
-
-2026.08.14
-
-令和８年熊本地震に係るクラウドファンディングの開始について
 
 1234…34 
 

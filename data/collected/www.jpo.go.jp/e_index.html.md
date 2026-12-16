@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "8bab09e25169e7a0561c0f0ee6dd6fda1b5c5f410e35db3bfd22952293b6a31b"
-fetched_at: "2026-12-11"
+content_hash: "7daaa8eab3d5bc4103b5a44e5110d242f205bec7f786d86180d5dabf36b10aff"
+fetched_at: "2026-12-16"
 ---
 JAPAN PATENT OFFICE
 
@@ -226,6 +226,9 @@ More
 More
 
 Pickup News
+JPO-INPI Examiner Exchange Program Held
+
+Pickup News
 JPO-MOIP Examiner Exchange Program Held
 
 Pickup News
@@ -236,9 +239,6 @@ Japan Patent Office (JPO) Conducted Training on PCT Receiving Office and Interna
 
 Pickup News
 JPO Provided IP Viet Nam Examiners with Face-to-Face Examination Practice Training Program in Cooperation with Japan International Cooperation Agency (JICA)
-
-Pickup News
-12th ID5 Annual Meeting Concludes Successfully
 
 PR & Social Media
 

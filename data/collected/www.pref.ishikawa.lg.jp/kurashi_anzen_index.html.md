@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "f5fd84724dbfbd16ef2d14f65f21d83474dc255e0148f91919b4c9b522252f20"
-fetched_at: "2026-12-15"
+content_hash: "c6ebb1107a63b6cf0bf3eda64deecbae5a21710e84a3e393475058342fc7b148"
+fetched_at: "2026-12-16"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
+12月16日
+石川県消防防災年報
+
+12月16日
+石川県消防防災年報 令和6年版（令和8年度刊行）
+
+12月16日
+消費者庁からのお知らせ
+
 12月15日
 石川県道路啓開計画
 
 12月15日
 石川県強靱化計画について
-
-12月15日
-石川県消費生活支援センター
-
-12月15日
-貸出図書のご案内
-
-12月15日
-「のとピッと」コラボレーションイベント・キャンペーン一覧
 
 新着情報一覧
 新着情報RSS
