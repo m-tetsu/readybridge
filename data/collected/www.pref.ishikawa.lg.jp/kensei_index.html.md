@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "ce863972cdf8f84523de2ec852f4073eb5cf1ddcb279c2f2d1a2c5a3675a8a48"
-fetched_at: "2026-12-16"
+content_hash: "fb5c737b4a1f058824c0ebbe72fc45e461f59c67829537e7686e0d3d6524b8be"
+fetched_at: "2026-12-17"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月17日
+石川県庁舎19階展望ロビーの施設案内
+
 12月16日
 スポーツ振興課の記者発表資料（令和8年度）
 
@@ -96,9 +99,6 @@ C
 
 12月16日
 人事・組織経営課の記者発表資料（令和8年度）
-
-12月16日
-産業政策課の記者発表資料（令和8年度）
 
 新着情報一覧
 新着情報RSS

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "484d23cc11901c097a93b024aff2fe59c16ae54a5ec08bc49248801883ce8ef4"
-fetched_at: "2026-10-11"
+content_hash: "3f6afcaaef592baa1beafae65876e19d5d146c9b8ca18ee3f54ebc21e12ece6e"
+fetched_at: "2026-12-17"
 ---
 特許庁
 
@@ -129,7 +129,7 @@ English
 知財仲裁ポータルサイト
 標準必須特許ポータルサイト
 オープンイノベーションポータルサイト
-スタートアップ&アトツギベンチャー プロボノ人材マッチングプログラム（2025年度）
+スタートアップ&アトツギベンチャー プロボノ人材マッチングプログラム（2026年度）
 意見交換を希望する企業等を募集します！～皆さまのご意見・ご要望・お悩みをお聞かせください！～
 
 特定支援情報

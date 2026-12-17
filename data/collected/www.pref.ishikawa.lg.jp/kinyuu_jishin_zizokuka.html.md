@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "cff823d2ac27c3b6169ed382593c0912c0efea8f0a0c4402f76a87488211eeac"
-fetched_at: "2026-12-14"
+content_hash: "db7315b6fa5a4fffc82dd8a7cf1dc790d2166313db3899488cdeb677d4283c2d"
+fetched_at: "2026-12-17"
 ---
 石川県
 
@@ -164,6 +164,7 @@ https://www.shokokai.or.jp/jizokuka_r1h/noto/（外部リンク）（商工会�
 
 商工労働部経営支援課
 
+R8.8大雨被災事業者再建支援補助金
 起業促進補助金
 石川県なりわい再建支援補助金
 賃上げ事業者支援センター
@@ -172,7 +173,6 @@ https://www.shokokai.or.jp/jizokuka_r1h/noto/（外部リンク）（商工会�
 金沢事業者支援センター
 中東・ウクライナ情勢や原油・原材料価格高騰に関する相談窓口の設置について
 【能登在住の事業者の方へ】能登事業者支援センターの開設について
-R8.8大雨被災事業者再建支援補助金
 石川県なりわい再建支援補助金の交付決定について
 なりわい再建支援補助金の実績報告について
 商店街にぎわい創出事業補助金

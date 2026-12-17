@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "57b41815036dabfd5f93f23caacce57693671160df63d85a8eca2fa2f670ccf3"
-fetched_at: "2026-12-16"
+content_hash: "16edd5d6d39556ef8b297a6d341925c23c4f511146dbe7d765b7ff5b90268421"
+fetched_at: "2026-12-17"
 ---
 お知らせ
 
@@ -35,11 +35,11 @@ fetched_at: "2026-12-16"
 写真で見る大臣の動き
 大臣・副大臣・大臣政務官ページへ
 
+古川大臣
+第26回 JAPAN VENTURE AWARDS 表彰式
+
 藤井大臣
 全国知事会地方創生・地域未来戦略推進本部による要請（令和8年12月14日）
-
-古川大臣
-2026年度全分野一斉演習の登壇・視察
 
 古川大臣
 東京大学 松尾・岩澤研究室 生成ＡＩ集中講座への参加

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "23e6e0d99cc1093a5e22a5ff0ee826afaf1e1f7e998ee97a56c78c6e5d3120f9"
-fetched_at: "2026-12-14"
+content_hash: "f0352cd520fa64e26f8eb15aead45ddaa2f9ddc54f4848c8b1d390fcf841a4b4"
+fetched_at: "2026-12-17"
 ---
 石川県
 
@@ -142,6 +142,7 @@ densan@pref.ishikawa.lg.jp
 
 商工労働部経営支援課
 
+R8.8大雨被災事業者再建支援補助金
 起業促進補助金
 石川県なりわい再建支援補助金
 賃上げ事業者支援センター
@@ -150,7 +151,6 @@ densan@pref.ishikawa.lg.jp
 金沢事業者支援センター
 中東・ウクライナ情勢や原油・原材料価格高騰に関する相談窓口の設置について
 【能登在住の事業者の方へ】能登事業者支援センターの開設について
-R8.8大雨被災事業者再建支援補助金
 石川県なりわい再建支援補助金の交付決定について
 なりわい再建支援補助金の実績報告について
 商店街にぎわい創出事業補助金
