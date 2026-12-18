@@ -6,11 +6,12 @@ pillar: "recover"
 category: "tax"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "96522831d144705110c1c1c994b5ae12dd2c9e2b8370ee866ad865973ba9897d"
-fetched_at: "2026-11-20"
+content_hash: "d7f78e4091b2ff77567715700dbcfa8fcd4c33c62f0839e181184e6ddcdc74d9"
+fetched_at: "2026-12-18"
 ---
 トピックス
 
+酒類関係申請書等の様式が新しくなりました（PDF/3,935KB）
 高騰する原料米価格にお困りの酒類業者の皆様へ
 米国の関税措置により影響を受ける酒類事業者の皆様へ
 

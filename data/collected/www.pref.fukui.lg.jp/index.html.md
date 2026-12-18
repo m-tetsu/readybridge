@@ -6,13 +6,13 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "c0c0ba1fe36f4a6cfaa6a544b8079dd97be0c7011c3ecd559ccffd6b4ef03e94"
-fetched_at: "2026-12-17"
+content_hash: "11d5172709ced899db1ad87042f453ac70e8c8143bebc3a4c2f8fb0fed2368e0"
+fetched_at: "2026-12-18"
 ---
 注目キーワード
 
+国道364号(丸岡町竹田地区)通行可
 インフルエンザに注意
-国道364号(丸岡町竹田地区)迂回路
 福井県職員採用
 生活学習館休館
 全国豊かな海づくり大会
@@ -118,14 +118,6 @@ RSS
 2026年12月12日
 
 【追加募集】「家事代行（お掃除代行）モニターキャンペーン」の参加者を募集しています！
-
-2026年12月10日
-
-「越前がに」の適切な表示について
-
-2026年12月10日
-
-悩みごと総合相談デー
 
 新着情報一覧を見る
 

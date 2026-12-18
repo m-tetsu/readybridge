@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "c6ebb1107a63b6cf0bf3eda64deecbae5a21710e84a3e393475058342fc7b148"
-fetched_at: "2026-12-16"
+content_hash: "035531944794e4cb5598934f7988e56a5f5f5aec823ebb88d8f20ac882a2f2cd"
+fetched_at: "2026-12-18"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月17日
+消費生活支援センター中期経営目標
+
+12月17日
+「石川県防災・減災推進条例」（案）に対するご意見の募集について
+
 12月16日
 石川県消防防災年報
 
@@ -93,12 +99,6 @@ C
 
 12月16日
 消費者庁からのお知らせ
-
-12月15日
-石川県道路啓開計画
-
-12月15日
-石川県強靱化計画について
 
 新着情報一覧
 新着情報RSS

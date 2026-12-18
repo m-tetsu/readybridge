@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "05a0817977e9fe7cc753a28c2ff03df828eafbad6c000319d02d32e670f6ea72"
-fetched_at: "2026-12-16"
+content_hash: "1664131dcb75d2d8c5c359a7e22c79831f2eb666bcc3af6edaa9e803a98d5643"
+fetched_at: "2026-12-18"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月17日
+精神科病院における障害者虐待防止
+
 12月16日
 インフルエンザ様疾患及び新型コロナウイルス感染症による集団感染事例
 
@@ -96,9 +99,6 @@ C
 
 12月16日
 患者情報
-
-12月16日
-病原体情報
 
 新着情報一覧
 新着情報RSS

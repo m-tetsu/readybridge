@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "712fc7d88a714da61420b4ae028b9197d8dba5c5d4d1f8928f2eb795d23ba4f4"
-fetched_at: "2026-12-17"
+content_hash: "5304d1782089a5e66f21fdbc8cf873feec95af6b885ac1e10951737776d481a6"
+fetched_at: "2026-12-18"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
-12月17日
-石川県職業能力開発プラザ  Plaza  Occupation ability development
+12月18日
+令和8年度冬季獣医系大学進学セミナーの実施について
 
 12月17日
-活動日程
+チャレンジ支援補助金
 
-12月16日
-R8.8大雨被災事業者再建支援補助金
+12月17日
+営業再開支援補助金の事業完了期間の延長
 
-12月16日
-R8.8大雨被災事業者再建支援補助金の交付決定について
+12月17日
+チャレンジ支援補助金の事業完了期間の延長
 
-12月16日
-旅行業の遵守状況及び安全確保状況の自己点検について
+12月17日
+これまでの検査結果
 
 新着情報一覧
 新着情報RSS

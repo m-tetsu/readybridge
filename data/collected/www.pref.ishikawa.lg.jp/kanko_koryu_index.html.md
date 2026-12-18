@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "33cadc20f4fd02a926a3846c8da100c2f5281d487fe04b94bebbebc019a89caa"
-fetched_at: "2026-12-16"
+content_hash: "ef138b2bb543ed3301752eacc57c1aa8f160efea091f736d871a061a243a6950"
+fetched_at: "2026-12-18"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月17日
+千里浜なぎさドライブウェイ交通規制情報
+
 12月16日
 令和8年度後期古文書講座「近代の史料を読もう」（全2回）
 
@@ -96,9 +99,6 @@ C
 
 12月14日
 パスポート申請のマイナポータルサイトのメンテナンスについて
-
-12月14日
-石川県文化財等災害復旧事業
 
 新着情報一覧
 新着情報RSS

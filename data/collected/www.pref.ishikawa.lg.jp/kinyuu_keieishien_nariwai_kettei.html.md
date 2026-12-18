@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "7e9d19c2b1e78c582bd821956c0438d14e5665eb9212359e9b6ae124dde755df"
-fetched_at: "2026-12-16"
+content_hash: "deaf6a2d24e0a1e757dc2ee0b60ce9b900088cba2966dc6c6775da01b3c02169"
+fetched_at: "2026-12-18"
 ---
 石川県
 
@@ -136,12 +136,12 @@ C
 
 商工労働部経営支援課
 
+チャレンジ支援補助金
+営業再開支援補助金
 R8.8大雨被災事業者再建支援補助金
 起業促進補助金
 石川県なりわい再建支援補助金
 賃上げ事業者支援センター
-チャレンジ支援補助金
-営業再開支援補助金
 金沢事業者支援センター
 中東・ウクライナ情勢や原油・原材料価格高騰に関する相談窓口の設置について
 【能登在住の事業者の方へ】能登事業者支援センターの開設について
