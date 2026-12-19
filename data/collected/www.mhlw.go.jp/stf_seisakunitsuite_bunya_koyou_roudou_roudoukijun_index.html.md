@@ -6,8 +6,8 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "e268af98a7f7e96c74e9746395c48da20d5ae4974a6d302b1c69a96cbd8e88c9"
-fetched_at: "2026-12-16"
+content_hash: "534a53aff4b34f31438e432ca95e282ee502a61f55582b7372345fc7d7c17cae"
+fetched_at: "2026-12-19"
 ---
 ホーム
 >
@@ -54,6 +54,10 @@ fetched_at: "2026-12-16"
 
 トピックス一覧
 
+2026年12月18日掲載
+令和８年度第11回「石綿に係る疾病の業務上外に関する検討会」を開催します
+NEW
+
 2026年12月16日掲載
 労災保険事業月報(令和８年10月)
 NEW
@@ -68,10 +72,6 @@ NEW
 
 2026年12月11日掲載
 一人親方の特別加入団体の保険関係消滅について
-NEW
-
-2026年12月11日更新
-職場における化学物質対策について
 NEW
 
 ページの先頭へ戻る

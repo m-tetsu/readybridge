@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "7daaa8eab3d5bc4103b5a44e5110d242f205bec7f786d86180d5dabf36b10aff"
-fetched_at: "2026-12-16"
+content_hash: "9ef0d3ef9e9f4e999f1498b5768984d21b9c562704d7fdeeec0a5f81b5a98fb6"
+fetched_at: "2026-12-19"
 ---
 JAPAN PATENT OFFICE
 
@@ -226,6 +226,12 @@ More
 More
 
 Pickup News
+“JPO-MOIP Trial and Appeal Experts Meeting (TAEM),” “JPO-CNIPA-MOIP Joint Experts Group for Trial and Appeal (JEGTA)” and “JPO-CNIPA-MOIP Opinion Exchange Meeting with Users” Held
+
+Pickup News
+G7 Heads Hold IP Office Conversation
+
+Pickup News
 JPO-INPI Examiner Exchange Program Held
 
 Pickup News
@@ -233,12 +239,6 @@ JPO-MOIP Examiner Exchange Program Held
 
 Pickup News
 JPO Participates in the Five Trademark Offices (TM5) Annual Meeting
-
-Pickup News
-Japan Patent Office (JPO) Conducted Training on PCT Receiving Office and International Searching Authority Operations for DGIP Officials
-
-Pickup News
-JPO Provided IP Viet Nam Examiners with Face-to-Face Examination Practice Training Program in Cooperation with Japan International Cooperation Agency (JICA)
 
 PR & Social Media
 

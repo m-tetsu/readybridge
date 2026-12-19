@@ -6,12 +6,16 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "91b6f4dc4dd60a81a35a4bebaa57c1345c42b91081883f77c13d54473e4601a8"
-fetched_at: "2026-12-18"
+content_hash: "59eca5715b483d2dbdbab2e77a1ed04e991757aeef9948ae1cffc25a701a5a9f"
+fetched_at: "2026-12-19"
 ---
 > 
 
 お知らせ
+
+2026.12.18
+
+「労働者健康安全機構中央治験審査委員会(第67回)会議の記録の概要」を掲載しました。
 
 2026.12.17
 
@@ -88,10 +92,6 @@ fetched_at: "2026-12-18"
 2026.09.14
 
 第19回じん肺診断技術研修の受講申込みを開始しました。
-
-2026.09.08
-
-2027年度（令和９年４月１日付）新規採用事務職員（施設採用コース）に係る第２期募集について
 
 1234…34 
 

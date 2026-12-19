@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "dd73804d6968e4abdb1ebcde552091a4a9ed802e5c591252defe47f35c075bf9"
-fetched_at: "2026-12-18"
+content_hash: "82cd3693d634f335d4e5e124307333bdd5715ce4af0ee623ce15e4b65d5486c0"
+fetched_at: "2026-12-19"
 ---
 お知らせ
 
@@ -36,16 +36,16 @@ fetched_at: "2026-12-18"
 大臣・副大臣・大臣政務官ページへ
 
 古川大臣
-OpenAI、日立製作所及び富士通による表敬訪問
+一元的なコンテンツ産業支援法人の設立検討タスクフォース（第4回）
+
+古川大臣
+第1回南鳥島レアアース泥開発の推進に向けた検討会
+
+山下大臣
+男女共同参画会議有識者議員との懇談会
 
 葉梨大臣
 沖縄県議会による要請
-
-古川大臣
-第26回 JAPAN VENTURE AWARDS 表彰式
-
-藤井大臣
-全国知事会地方創生・地域未来戦略推進本部による要請（令和8年12月14日）
 
 中司大臣
 規制改革推進会議 第3回自動運転・モビリティサブワーキング・グループ

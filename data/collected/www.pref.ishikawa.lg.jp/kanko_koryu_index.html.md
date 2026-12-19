@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "ef138b2bb543ed3301752eacc57c1aa8f160efea091f736d871a061a243a6950"
-fetched_at: "2026-12-18"
+content_hash: "9fe80c14458f1bcccfe16688e302bf1986f4653e7462dfeeb3cb718ed950133a"
+fetched_at: "2026-12-19"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月18日
+いしかわ観光特使について
+
 12月17日
 千里浜なぎさドライブウェイ交通規制情報
 
@@ -96,9 +99,6 @@ C
 
 12月15日
 多文化共生フェスタ【終了しました】
-
-12月14日
-パスポート申請のマイナポータルサイトのメンテナンスについて
 
 新着情報一覧
 新着情報RSS

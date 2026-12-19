@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "5304d1782089a5e66f21fdbc8cf873feec95af6b885ac1e10951737776d481a6"
-fetched_at: "2026-12-18"
+content_hash: "215ca9fbc96bbd5ec1ba2d8cdaa699fc31fcf69e310170efeadc48946f50f688"
+fetched_at: "2026-12-19"
 ---
 石川県
 
@@ -86,19 +86,19 @@ C
 新着情報
 
 12月18日
-令和8年度冬季獣医系大学進学セミナーの実施について
+石川県なりわい再建支援補助金
 
-12月17日
-チャレンジ支援補助金
+12月18日
+石川県なりわい再建支援補助金の交付決定について
 
-12月17日
-営業再開支援補助金の事業完了期間の延長
+12月18日
+なりわい再建支援補助金の実績報告について
 
-12月17日
-チャレンジ支援補助金の事業完了期間の延長
+12月18日
+国際ビジネスサポートデスク INTERNATIONAL BUSINESS SUPPORT DESK
 
-12月17日
-これまでの検査結果
+12月18日
+いしかわ障害者雇用推進カンパニー（障害者雇用推進企業）紹介2
 
 新着情報一覧
 新着情報RSS

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "11d5172709ced899db1ad87042f453ac70e8c8143bebc3a4c2f8fb0fed2368e0"
-fetched_at: "2026-12-18"
+content_hash: "948b8201b39be7709db5c036bf54889c4ebfb8a1a06be5d44200099e6ed09a58"
+fetched_at: "2026-12-19"
 ---
 注目キーワード
 
@@ -111,6 +111,10 @@ RSS
 県政情報
 
 「知りたいこと」を選択してください。
+2026年12月18日
+
+自治医科大学のご案内 令和９年度入学試験出願受付期間：令和９年１月４日（月）～１月２０日（水）
+
 2026年12月16日
 
 ＷＥＢ出願システムに関するお知らせ（随時情報提供）
