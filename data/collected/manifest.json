@@ -864,7 +864,7 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/saigai_202401jishin-mokutekibetsu.html.md"
   },
   "https://www.pref.fukui.lg.jp/index.html": {
-    "hash": "948b8201b39be7709db5c036bf54889c4ebfb8a1a06be5d44200099e6ed09a58",
+    "hash": "15e12bda4aacada93d609ae3ea9918b71d4923730f4b5c55c9098b9053d726b7",
     "title": "ホーム | 福井県ホームページ",
     "fetched_at": "2026-12-19",
     "file": "data/collected/www.pref.fukui.lg.jp/index.html.md"
@@ -2964,9 +2964,9 @@
     "file": "data/collected/www.jpo.go.jp/system_patent_pct_tetuzuki_yusenken_kaifuku.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/index.html": {
-    "hash": "4ec964d2f1556d7a2f675a174e4744696f2159ddc805ab59e504ec7e3b8580f2",
+    "hash": "0514f8932c05c9a6cd75124c63ab148b1b643a7505ff66998010788fe7ac1c68",
     "title": "石川県ホームページ",
-    "fetched_at": "2026-12-19",
+    "fetched_at": "2026-12-20",
     "file": "data/collected/www.pref.ishikawa.lg.jp/index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html": {
@@ -4512,9 +4512,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/keiei_shokibo_2024_240411nariwai.pdf"
   },
   "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html": {
-    "hash": "9fe80c14458f1bcccfe16688e302bf1986f4653e7462dfeeb3cb718ed950133a",
+    "hash": "a67af961e2660d8d8d669b79d76bcfaeb87d65079f425245dd57fecf8aa378cf",
     "title": "観光・文化・スポーツ | 石川県",
-    "fetched_at": "2026-12-19",
+    "fetched_at": "2026-12-20",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kanko_koryu_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/shigoto/index.html": {

@@ -6,7 +6,7 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "948b8201b39be7709db5c036bf54889c4ebfb8a1a06be5d44200099e6ed09a58"
+content_hash: "15e12bda4aacada93d609ae3ea9918b71d4923730f4b5c55c9098b9053d726b7"
 fetched_at: "2026-12-19"
 ---
 注目キーワード
@@ -118,10 +118,6 @@ RSS
 2026年12月16日
 
 ＷＥＢ出願システムに関するお知らせ（随時情報提供）
-
-2026年12月12日
-
-【追加募集】「家事代行（お掃除代行）モニターキャンペーン」の参加者を募集しています！
 
 新着情報一覧を見る
 
