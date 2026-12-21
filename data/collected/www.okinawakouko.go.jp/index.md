@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "30391e321c1d3152b77849f962043e6fe3b13b8694e31397fa09740f03755d7c"
-fetched_at: "2026-12-19"
+content_hash: "ca76843a19958da10358fa9b07b2d80e4231670fdb72b81ca15c733635628276"
+fetched_at: "2026-12-21"
 ---
 特別相談窓口
 
@@ -164,6 +164,10 @@ RSS
 開催期間 2026年12月21日
 
 「沖縄地域PPP/PFIプラットフォーム 第2回PPP実践講座」のご案内
+
+開催期間 2027年01月20日
+
+渡嘉敷村商工会における「出張相談会」の開催について
 
 開催期間 2027年01月20日
 

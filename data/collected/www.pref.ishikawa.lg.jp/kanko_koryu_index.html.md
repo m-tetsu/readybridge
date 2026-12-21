@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "a67af961e2660d8d8d669b79d76bcfaeb87d65079f425245dd57fecf8aa378cf"
-fetched_at: "2026-12-20"
+content_hash: "5449e2320a3461649bc5a183b0e6bb3859bbee53938b5fda96293cc9f5777d0d"
+fetched_at: "2026-12-21"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月21日
+埴輪男子立像
+
+12月21日
+審議会、協議会等
+
 12月18日
 いしかわ観光特使について
 
@@ -93,12 +99,6 @@ C
 
 12月18日
 れきはくゼミナール「加賀守護富樫氏を追う」
-
-12月17日
-千里浜なぎさドライブウェイ交通規制情報
-
-12月16日
-令和8年度後期古文書講座「近代の史料を読もう」（全2回）
 
 新着情報一覧
 新着情報RSS

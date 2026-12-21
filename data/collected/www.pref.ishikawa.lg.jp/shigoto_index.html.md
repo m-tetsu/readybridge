@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "215ca9fbc96bbd5ec1ba2d8cdaa699fc31fcf69e310170efeadc48946f50f688"
-fetched_at: "2026-12-19"
+content_hash: "00c3d6b688da1bf46caaaab510cc2acd0a7a945a817a1ceda8871edcfa2fc5b4"
+fetched_at: "2026-12-21"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月21日
+活動日程
+
 12月18日
 石川県なりわい再建支援補助金
 
@@ -96,9 +99,6 @@ C
 
 12月18日
 国際ビジネスサポートデスク INTERNATIONAL BUSINESS SUPPORT DESK
-
-12月18日
-いしかわ障害者雇用推進カンパニー（障害者雇用推進企業）紹介2
 
 新着情報一覧
 新着情報RSS

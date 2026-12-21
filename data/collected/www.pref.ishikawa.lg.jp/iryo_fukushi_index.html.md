@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "4db0ae628f2e6c0328e619ab4c4da2800dc90acb6a7e167903bf2a554c105044"
-fetched_at: "2026-12-19"
+content_hash: "411211b02540996525cfad91388a75c04e9a45d959d546ed074310d52126c10b"
+fetched_at: "2026-12-21"
 ---
 石川県
 
@@ -95,10 +95,10 @@ C
 奥能登新病院一部事務組合設立協議会
 
 12月18日
-身体障害者福祉法第15条の指定医師について
+石川県内のこどもの救急
 
 12月18日
-身体障害者福祉専門分科会について
+医療機能情報提供制度について
 
 新着情報一覧
 新着情報RSS

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "632079380894275d0c8c892320d6b949bf8d2c32c82dccf5d77b3336a94e58df"
-fetched_at: "2026-12-18"
+content_hash: "769c40f1fbef06e160def3c6240ced4971ff8d67af24371280ff9bf43c0e1375"
+fetched_at: "2026-12-21"
 ---
 4号:突発的災害(自然災害等)
 
@@ -24,7 +24,7 @@ fetched_at: "2026-12-18"
 
 現在の指定案件
 
-令和6年能登半島地震(93KB)（2026年9月30日更新）
+令和6年能登半島地震(191KB)（2026年12月21日更新）
 令和8年熊本地震(104KB)（2026年12月18日更新）
 令和8年8月13日からの大雨に伴う災害(187KB)（2026年12月15日更新）
 令和8年8月27日からの大雨に伴う災害(197KB)（2026年9月29日）
