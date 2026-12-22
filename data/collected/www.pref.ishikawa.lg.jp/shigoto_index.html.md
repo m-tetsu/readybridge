@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "00c3d6b688da1bf46caaaab510cc2acd0a7a945a817a1ceda8871edcfa2fc5b4"
-fetched_at: "2026-12-21"
+content_hash: "2b495f19b5f64692574279cfa0e56efe6272efa1760c5898672d48c4750ff715"
+fetched_at: "2026-12-22"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
+12月22日
+令和6年能登半島地震からの復旧・復興について
+
+12月22日
+新たな「いしかわの水産業振興振興ビジョン」策定検討委員会の開催について
+
 12月21日
-活動日程
+石川県委託訓練 事業者向け各種お知らせ
 
-12月18日
-石川県なりわい再建支援補助金
+12月21日
+いしかわ障害者雇用推進カンパニー（障害者雇用推進企業）紹介2
 
-12月18日
-石川県なりわい再建支援補助金の交付決定について
-
-12月18日
-なりわい再建支援補助金の実績報告について
-
-12月18日
-国際ビジネスサポートデスク INTERNATIONAL BUSINESS SUPPORT DESK
+12月21日
+石川県県有林J-クレジットについて
 
 新着情報一覧
 新着情報RSS

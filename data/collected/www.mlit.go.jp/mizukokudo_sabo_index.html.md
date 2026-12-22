@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "facility-prep"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "fdd5e32071ff4927dd2bcbaab90edda7553e8e840c08bbf5bf0989887318bcc0"
-fetched_at: "2026-11-28"
+content_hash: "c8d323f6283ff8140e4a30ba3c1a5d01fd657bce9a980034258a7072f3d2ed4a"
+fetched_at: "2026-12-22"
 ---
 水管理・国土保全トップ水資源部下水道部砂防部
 
@@ -32,6 +32,8 @@ fetched_at: "2026-11-28"
 過去のトピックス一覧
 
 報道発表資料
+
+令和８年12月18日21時55分頃の北海道東方沖の地震に伴う土砂災害に関する警報等の暫定的な運用について（令和８年１２月１９日）
 
 １２月１日～７日は「雪崩防災週間」です（令和８年１１月２７日）
 

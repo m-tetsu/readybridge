@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "a92aca96cb7dab5a78a9b0ce29d156d103ee6c2ec94000a33306fe017a81dcef"
-fetched_at: "2026-12-19"
+content_hash: "4d5c56cf2e8ce691d8ad7d8398de33407a070602bca3600475075f23cddc8cc2"
+fetched_at: "2026-12-22"
 ---
 特許庁
 
@@ -21,10 +21,10 @@ English
 メニュー
 
 重要なお知らせ
-大規模なシステム障害に伴うメールシステムの不具合への対応について（11月16日更新）
+令和8年（2026年）熊本地震により影響を受けた方へ
 
 重要なお知らせ
-特許庁を装った不審なメールにご注意ください
+オンライン発送制度の見直しについて
 
 重要なお知らせ
 手続デジタル化の詳細について

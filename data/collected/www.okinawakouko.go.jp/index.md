@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "ca76843a19958da10358fa9b07b2d80e4231670fdb72b81ca15c733635628276"
-fetched_at: "2026-12-21"
+content_hash: "856b63448a421298d54342c61c63795a1e2231542c5c26f8d17f29a1dab7a535"
+fetched_at: "2026-12-22"
 ---
 特別相談窓口
 
@@ -160,10 +160,6 @@ RSS
 
 セミナー・相談会
 店舗別セミナー・相談会一覧
-
-開催期間 2026年12月21日
-
-「沖縄地域PPP/PFIプラットフォーム 第2回PPP実践講座」のご案内
 
 開催期間 2027年01月20日
 

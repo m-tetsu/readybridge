@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "5bc24919b3cf53a85b23ea5f9370c90496092ad5ab4b59e2e724adf5db5199a9"
-fetched_at: "2026-12-19"
+content_hash: "666d9e75dcd3cd47039e640b000e7e6f47f5a2c1c6f506b6fa907c056cfe8ad2"
+fetched_at: "2026-12-22"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月22日
+教育委員会記者発表資料 令和8年度12月分
+
+12月21日
+石川県生涯学習審議会
+
 12月18日
 世界農業遺産国際スタディ・プログラムについて
 
@@ -92,13 +98,7 @@ C
 世界農業遺産国際スタディ・プログラム     令和8年度の実施結果
 
 12月18日
-基本研修
-
-12月18日
 テレビ・ラジオ番組のご案内
-
-12月17日
-教育委員会記者発表資料 令和8年度12月分
 
 新着情報一覧
 新着情報RSS

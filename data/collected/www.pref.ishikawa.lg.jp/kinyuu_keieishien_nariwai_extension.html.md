@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "7f99ba87bb428655b210aae892225a749a5ee56388a0674330d8a3d85c013bbe"
-fetched_at: "2026-11-25"
+content_hash: "d7cb1199645f8c96f80e50c90d83bab63972c2a0ddd2dc984ff8952ff6c4144b"
+fetched_at: "2026-12-22"
 ---
 石川県
 
@@ -82,7 +82,7 @@ C
 閉じる
 
 印刷
-更新日：2026年11月24日
+更新日：2026年12月21日
 
 なりわい再建支援補助金の事業完了期間の延長
 令和９年度への繰越手続ついてお知らせします
