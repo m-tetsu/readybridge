@@ -6,11 +6,13 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "b014aceaa32fafbab01ecc11ac0ce1c0523d833aaf685d3a711e337a2a2de907"
-fetched_at: "2026-12-16"
+content_hash: "420518647fe105248a22e9e02c625ca87bdd6c2d4211dcd38cf8c920456102a0"
+fetched_at: "2026-12-23"
 ---
 令和8年熊本地震に伴う災害関連情報（過去のお知らせ情報）
 
+2026年12月23日
+「令和8年熊本地震復興支援投資事業有限責任組合」が設立されました
 2026年12月16日
 「小規模事業者持続化補助金＜一般型 災害支援枠（令和8年熊本地震）＞（3次）」の公募要領を公開しました
 2026年12月16日

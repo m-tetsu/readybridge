@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "fa345b67fdefd16e0344af8ae388c16eb7d69870c98d9e73add69bb403cabbb7"
-fetched_at: "2026-12-22"
+content_hash: "8d30f91e91fbcee072b0105f2048e9f0875f9e1e7fa9cbda5be9fd9044476388"
+fetched_at: "2026-12-23"
 ---
 注目キーワード
 
@@ -111,6 +111,10 @@ RSS
 県政情報
 
 「知りたいこと」を選択してください。
+2026年12月23日
+
+福井県福祉のまちづくり条例施行規則の一部改正に関するパブリックコメントの募集
+
 2026年12月21日
 
 参加型企画展 エンゼルランドふくいのあったらいいなを考えよう

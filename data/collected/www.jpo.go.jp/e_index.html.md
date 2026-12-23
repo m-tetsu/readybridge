@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "9ef0d3ef9e9f4e999f1498b5768984d21b9c562704d7fdeeec0a5f81b5a98fb6"
-fetched_at: "2026-12-19"
+content_hash: "2d75de5680c685fad722bb3ca7ed9e5306f776ae8bdafc6a319222b852036a3a"
+fetched_at: "2026-12-23"
 ---
 JAPAN PATENT OFFICE
 
@@ -226,6 +226,9 @@ More
 More
 
 Pickup News
+Active Cooperation with Africa Reaffirmed at the OAPI Administrative Council Meeting and ARIPO 50th Anniversary Celebrations
+
+Pickup News
 “JPO-MOIP Trial and Appeal Experts Meeting (TAEM),” “JPO-CNIPA-MOIP Joint Experts Group for Trial and Appeal (JEGTA)” and “JPO-CNIPA-MOIP Opinion Exchange Meeting with Users” Held
 
 Pickup News
@@ -236,9 +239,6 @@ JPO-INPI Examiner Exchange Program Held
 
 Pickup News
 JPO-MOIP Examiner Exchange Program Held
-
-Pickup News
-JPO Participates in the Five Trademark Offices (TM5) Annual Meeting
 
 PR & Social Media
 

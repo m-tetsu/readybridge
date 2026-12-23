@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "d922c7e135b76b4b563a8438088f6f96e7d678efbd4cee5b7ff217de7e00bbbe"
-fetched_at: "2026-12-19"
+content_hash: "eb1df5a2612553789cf433a057628b8e1b25f8e4bc8894e4223155e9aba749d2"
+fetched_at: "2026-12-23"
 ---
 日本の防災をかえていく。
 
@@ -25,6 +25,10 @@ fetched_at: "2026-12-19"
 令和6年能登半島地震について
 
 新着情報記者発表
+
+12月22日公表
+
+「令和８年熊本地震に係る検証チーム（第１回）」の開催について
 
 12月18日公表
 

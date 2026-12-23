@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "b3770e1e446ba6e87d62ec883f7de6b8cbb64de862a961529d0e3608a3a9d7b8"
-fetched_at: "2026-12-22"
+content_hash: "dcca3ca637f7fa929be379f66aaa28ba4464ecebb1d95b59befeed54cc8a6c98"
+fetched_at: "2026-12-23"
 ---
 石川県
 
@@ -162,11 +162,11 @@ C
 
 新着情報
 
+石川県障害者施策推進協議会の委員を募集します（2026年12月22日）
 令和6年（2024年）能登豪雨に係る災害義援金の受付について（2026年12月22日）
 いしかわ観光特使の募集について（2026年12月21日）
 令和8年度石川県調理師試験の実施について（2026年12月18日）
 いしかわ観光特使について（2026年12月18日）
-意見募集（パブリックコメント）（2026年12月17日）
 
 新着情報一覧
 新着情報RSS
