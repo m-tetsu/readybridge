@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "748bdbef199f4e8d6d51f3bb724bee2422b0b6b8359ea3908979bc28c5481c77"
-fetched_at: "2026-12-23"
+content_hash: "fd2db7609fb5dc8b7c95117cdebc9c7a62f130f0bf8e69e5bfc2e2497ccc57ea"
+fetched_at: "2026-12-24"
 ---
 石川県
 
@@ -91,14 +91,14 @@ C
 12月23日
 防災士育成講座のご案内
 
-12月22日
-石川県防災・減災推進条例について
+12月23日
+能登デジタルライフラインについて
 
-12月22日
-令和6年（2024年）奥能登豪雨災害義援金配分委員会について
+12月23日
+「のとピッとスポット」について
 
-12月22日
-令和8年（2026年）8月大雨に係る災害義援金の受付について
+12月23日
+能登デジタルライフライン推進協議会について（能登デジタルライフライン）
 
 新着情報一覧
 新着情報RSS

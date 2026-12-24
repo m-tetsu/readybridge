@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "eb1df5a2612553789cf433a057628b8e1b25f8e4bc8894e4223155e9aba749d2"
-fetched_at: "2026-12-23"
+content_hash: "7dfdace58a7354f91921f383087555e0168425a4b24d6bc5d30a9094e1f3bf7d"
+fetched_at: "2026-12-24"
 ---
 日本の防災をかえていく。
 
@@ -155,6 +155,10 @@ fetched_at: "2026-12-23"
 令和８年熊本地震に係る現場視察に関する報告（PDF形式：593KB）
 
 新着情報一覧
+
+12月23日公表
+
+令和８年度国民保護 避難救援共同・実動訓練報道発表（PDF形式：1.1MB）
 
 12月19日公表
 

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "6f5d24e95578226ab8c38aa6757c6822e4dde35ff8738f6167b204e70beb5dd7"
-fetched_at: "2026-12-23"
+content_hash: "537a19e6c96d95881d005dc3192db2eaa342525b75bbc5eb94206fca6df1ae3f"
+fetched_at: "2026-12-24"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月23日
+石川ウッドセンターについて
+
 12月22日
 パスポート申請のマイナポータルサイトのメンテナンスについて
 
@@ -96,9 +99,6 @@ C
 
 12月21日
 埴輪男子立像
-
-12月21日
-審議会、協議会等
 
 新着情報一覧
 新着情報RSS
