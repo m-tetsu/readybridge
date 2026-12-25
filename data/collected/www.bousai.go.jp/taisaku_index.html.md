@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "e467baea35b8f6b35d2eb59fd2405af4140d0052451ea64c3c804f95571cfb16"
-fetched_at: "2026-12-03"
+content_hash: "e59a1642b0f30f877592ddfe8487bfe367bd749261eadc8fddd83d82f680d7c8"
+fetched_at: "2026-12-25"
 ---
 お役立ち情報
 一般向け
@@ -151,6 +151,13 @@ ISUT（災害時情報集約支援チーム）
 事前防災対策総合推進費
 
 事前防災対策総合推進費
+
+災害別予算制度
+
+災害ごとに関連する支援制度について整理しておりますので、地域の実情に応じて活用の際の参考にしてください。
+
+斜面災害に関する災害対策に関する各種制度（令和8年12月）
+火山災害発生時において地方公共団体が活用可能な支援措置（令和5年2月）(PDF形式：300.9KB)
 
 船舶活用医療
 

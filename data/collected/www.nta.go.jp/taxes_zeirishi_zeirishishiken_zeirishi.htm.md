@@ -6,8 +6,8 @@ pillar: "recover"
 category: "tax"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "134f464e5e01f945d4a6a94f547e1ca185391c069f03522a773c7d8e61896f27"
-fetched_at: "2026-11-27"
+content_hash: "c78ba8063ed85f48620b73cb9f8fa98c36a2826035a55e6503ec67d16c14eb7b"
+fetched_at: "2026-12-25"
 ---
 税理士試験の概要
 詳細はこちら
@@ -28,6 +28,8 @@ fetched_at: "2026-11-27"
 
 令和８年度（第76回）税理士試験
 
+令和８年度（第76回）税理士試験結果公表（PDF/131KB）
+令和８年度（第76回）税理士試験（再試験）合格者一覧等の公表
 令和９年度（第77回）税理士試験実施スケジュール（予定）(PDF/100KB)
 令和８年度（第76回）税理士試験合格者一覧等の公表
 令和８年度（第76回）税理士試験（所得税法及び住民税）の採点について(PDF/101KB)

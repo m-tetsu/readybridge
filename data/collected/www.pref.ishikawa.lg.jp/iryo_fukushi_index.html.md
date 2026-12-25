@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "b814d722ed13f9c2adde862d1761da3b47de2f6b7c1c6bac4c03284ccb4c73fe"
-fetched_at: "2026-12-24"
+content_hash: "8878c954f0cd06da517db21ded9e3091b4b9070293746804331a9123105ed1bf"
+fetched_at: "2026-12-25"
 ---
 石川県
 
@@ -86,6 +86,9 @@ C
 新着情報
 
 12月24日
+B.成人保健（生活習慣病予防）
+
+12月24日
 医療機関へ各種のお知らせ
 
 12月24日
@@ -96,9 +99,6 @@ C
 
 12月23日
 インフルエンザ様疾患及び新型コロナウイルス感染症による集団感染事例
-
-12月23日
-石川県感染症情報センター
 
 新着情報一覧
 新着情報RSS

@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "711b6adaf1cb5c228a41686e23dd3fb06fa5fa49b5fe627950964948844361e5"
-fetched_at: "2026-11-02"
+content_hash: "ea34d0037f9babc658d64a1dcd5cd3598bfaa6e24343c073480445a75c5c5227"
+fetched_at: "2026-12-25"
 ---
 お役立ち情報
 一般向け
@@ -50,6 +50,7 @@ ISUT（災害時情報集約支援チーム）
 災害時にトップがなすべきこと
 防災（ぼうさい）について学ぼう！考えよう！
 一日前プロジェクト
+災害別予算制度
 
 このページの先頭へ
 

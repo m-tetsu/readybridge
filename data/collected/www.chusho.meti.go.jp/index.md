@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "c8479d363a8c93a2d70306870fd88ac9102558ff1ef8f1e5c3d6e78ff9434c42"
-fetched_at: "2026-12-24"
+content_hash: "bc19b12cc899b94df8d1a0bf4cf7e691c9a75539d16872547fe30dd7e6063063"
+fetched_at: "2026-12-25"
 ---
 重要なお知らせ
 
@@ -22,6 +22,8 @@ fetched_at: "2026-12-24"
 
 公式X
 
+2026年12月25日
+「中小企業AX実装ガイドライン（意見募集版）」を公表します
 2026年12月23日
 「令和8年熊本地震復興支援投資事業有限責任組合」が設立されました
 2026年12月21日更新

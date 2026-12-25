@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "769c40f1fbef06e160def3c6240ced4971ff8d67af24371280ff9bf43c0e1375"
-fetched_at: "2026-12-21"
+content_hash: "6b9af3dc8524e46d2dbb9a512d5686098366a80bb9f1e5609aa3d5b73ba6dc96"
+fetched_at: "2026-12-25"
 ---
 4号:突発的災害(自然災害等)
 
@@ -31,6 +31,7 @@ fetched_at: "2026-12-21"
 令和8年台風第24号及び前線による大雨に伴う災害(89KB)（2026年10月9日）
 令和8年台風第25号に伴う災害(215KB)（2026年11月2日更新）
 令和8年台風第18号に伴う災害(87KB)（2026年11月2日）
+令和8年11月20日からの大雪に係る災害(190KB)（2026年12月25日）
 
 指定期間は3ヶ月ごとに調査の上、必要に応じて延長します。
 指定期間とは認定申請をすることができる期間をいいます。
