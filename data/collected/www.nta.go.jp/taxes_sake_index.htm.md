@@ -6,8 +6,8 @@ pillar: "recover"
 category: "tax"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "d7f78e4091b2ff77567715700dbcfa8fcd4c33c62f0839e181184e6ddcdc74d9"
-fetched_at: "2026-12-18"
+content_hash: "0af983f3cdf054657e83e2d478e20234fbc7407447d38c206b1d3cf00bb4c312"
+fetched_at: "2026-12-26"
 ---
 トピックス
 
@@ -59,6 +59,7 @@ fetched_at: "2026-12-18"
 酒類業振興関係予算の概況
 酒類業振興関係予算の概要
 
+令和９年度予算（PDF/777KB）
 令和８年度予算（PDF/745KB）
 令和７年度補正予算（PDF/579KB）
 令和７年度予算（PDF/947KB）

@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "0aab495f58e445fc13e18bb956d850d10d3c02ccdce227476986d3839585b2c9"
-fetched_at: "2026-12-25"
+content_hash: "842e8d543f370d200cf7b491f1488aced382706663cf5561f8c2e2d337bdaee0"
+fetched_at: "2026-12-26"
 ---
 石川県
 
@@ -85,14 +85,14 @@ C
 
 新着情報
 
+12月25日
+石川ウッドセンターについて
+
 12月24日
 「能登とつながる文化まつり」(東京国立博物館『博物館に初もうで』関連イベント)の開催について
 
 12月24日
 「いしかわの里山里海 物産フェア」開催！
-
-12月23日
-石川ウッドセンターについて
 
 12月22日
 パスポート申請のマイナポータルサイトのメンテナンスについて

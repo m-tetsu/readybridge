@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "e32e3cf0534a3bdd45426dd6397522994ce74d3c0f28411a91ec484c992a032e"
-fetched_at: "2026-12-24"
+content_hash: "0dcfd52913a12c4bea2efb23518eda2ec4143fc2db7bd5f1c1d13f0cc97684f4"
+fetched_at: "2026-12-26"
 ---
 お知らせ
 
@@ -37,6 +37,9 @@ fetched_at: "2026-12-24"
 写真で見る大臣の動き
 大臣・副大臣・大臣政務官ページへ
 
+中司大臣
+令和8年度「バリアフリー・ユニバーサルデザイン推進功労者表彰」表彰式への出席 
+
 葉梨大臣
 令和9年度沖縄振興予算大臣折衝
 
@@ -48,9 +51,6 @@ fetched_at: "2026-12-24"
 
 山下大臣
 東京ウィメンズプラザ・はたらく女性スクエア視察
-
-中司大臣
-第30回規制改革推進会議
 
 小野田大臣
 第15回経済安全保障重要技術育成プログラム（K Program）に係るプログラム会議

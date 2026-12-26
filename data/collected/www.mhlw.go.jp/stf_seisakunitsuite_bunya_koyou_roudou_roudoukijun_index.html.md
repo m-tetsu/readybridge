@@ -6,8 +6,8 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "534a53aff4b34f31438e432ca95e282ee502a61f55582b7372345fc7d7c17cae"
-fetched_at: "2026-12-19"
+content_hash: "37e38bb0364af23c50d8af318760b1e27b601686eacbebc7d72a20921c0db4d2"
+fetched_at: "2026-12-26"
 ---
 ホーム
 >
@@ -135,7 +135,7 @@ NEW
 地域別最低賃金の全国一覧 
 特定最低賃金について 
 業務改善助成金 
-賃金引き上げ特設ページ 
+賃金引き上げ特設ページ
 資金移動業者の口座への賃金支払（賃金のデジタル払い）について
 未払賃金立替払制度の概要と実績 
 

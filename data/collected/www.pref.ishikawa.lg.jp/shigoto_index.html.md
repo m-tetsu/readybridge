@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "edfd9a6b74da0d3d78b22283ec2c66dc4e42c37984a20904f5198d5b76913316"
-fetched_at: "2026-12-25"
+content_hash: "ad3675f97eb9a9d1521b7f47c956dc8ec12a321efccddeb8e2b96bd2ec56bcad"
+fetched_at: "2026-12-26"
 ---
 石川県
 
@@ -91,14 +91,14 @@ C
 12月25日
 里山里海ビジネスワークショップの開催について
 
-12月24日
+12月25日
+石川県委託訓練 事業者向け各種お知らせ
+
+12月25日
+旅行業について
+
+12月25日
 これまでの検査結果
-
-12月24日
-病害虫発生予察情報
-
-12月24日
-主要業務
 
 新着情報一覧
 新着情報RSS
