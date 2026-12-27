@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "88e8c0185da7c5cea4b086b4be5e9ea17a72550fc1a41fb66d85f2727f497aca"
-fetched_at: "2026-12-26"
+content_hash: "5f119fb296855fba2b7612d124c88382f62cb309a1504a2c134be31286a7dd05"
+fetched_at: "2026-12-27"
 ---
 注目キーワード
 
@@ -111,6 +111,10 @@ RSS
 県政情報
 
 「知りたいこと」を選択してください。
+2026年12月27日
+
+福井県広報誌「県政広報 福のたより」令和9年1月号
+
 2026年12月25日
 
 ふくいの未来をつくる仕事発見ＤＡＹ！～福井県庁土木職シゴト体験会～
