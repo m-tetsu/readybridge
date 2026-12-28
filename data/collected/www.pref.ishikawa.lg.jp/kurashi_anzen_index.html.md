@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "33af942485f367f4d1decc0af94bc03de316ef04f3759d193f2e27d0efbae6bd"
-fetched_at: "2026-12-26"
+content_hash: "6ebd983fb4b85e6d8da388fd087a929cc234fb7b1284eec53351f2dd1debd600"
+fetched_at: "2026-12-28"
 ---
 石川県
 
@@ -89,16 +89,16 @@ C
 令和6年能登半島地震 復旧・復興のあゆみ
 
 12月25日
-大雪による被害に注意してください。
-
-12月25日
-大雪に関する情報(令和8年度)
-
-12月25日
 「のとピッと」コラボレーションイベント・キャンペーン一覧
 
 12月25日
-令和8年（2026年）8月大雨に係る災害義援金の受付について
+高圧ガス保安法
+
+12月25日
+消防団入団促進に関する「統一標語」が決定しました。
+
+12月25日
+大雪による被害に注意してください。
 
 新着情報一覧
 新着情報RSS

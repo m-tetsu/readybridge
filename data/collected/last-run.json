@@ -1,15 +1,30 @@
 {
   "summary": {
-    "ran_at": "2026-12-27T01:03:18.495Z",
+    "ran_at": "2026-12-28T01:27:30.170Z",
     "pages_fetched": 800,
     "new": 0,
-    "changed": 1,
-    "unchanged": 799,
-    "skipped": 77
+    "changed": 16,
+    "unchanged": 784,
+    "skipped": 115
   },
   "new": [],
   "changed": [
-    "https://www.pref.fukui.lg.jp/index.html"
+    "https://www.pref.fukui.lg.jp/index.html",
+    "https://www.mhlw.go.jp/index.html",
+    "https://www.bousai.go.jp/index.html",
+    "https://www.cao.go.jp/",
+    "http://www.okinawakouko.go.jp/",
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_kettei.html",
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/hukkyuu_shotengai.html",
+    "https://www.pref.ishikawa.lg.jp/index.html",
+    "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html",
+    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
+    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
+    "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html",
+    "https://www.pref.ishikawa.lg.jp/shigoto/index.html",
+    "https://www.pref.ishikawa.lg.jp/kensei/index.html",
+    "https://www.pref.ishikawa.lg.jp/shinchaku/index.html",
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_jisseki.html"
   ],
   "unchanged": [
     "https://www.chusho.meti.go.jp/saigai.html",
@@ -202,7 +217,6 @@
     "https://www.jfc.go.jp/n/rate/index.html",
     "https://www.jfc.go.jp/n/finance/search/keitoku.html",
     "https://www.jfc.go.jp/n/finance/search/sogyo_tokurei_m.html",
-    "https://www.mhlw.go.jp/index.html",
     "https://www.mhlw.go.jp/stf/seisakunitsuite/index.html",
     "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/index.html",
     "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/index.html",
@@ -418,12 +432,10 @@
     "https://www.bousai.go.jp/kyoiku/kigyou/",
     "https://disaportal.gsi.go.jp/",
     "https://www.river.go.jp/",
-    "https://www.bousai.go.jp/index.html",
     "https://www.bousai.go.jp/oyakudachi/info_general.html",
     "https://www.bousai.go.jp/oyakudachi/info_kigyou.html",
     "https://www.bousai.go.jp/oyakudachi/info_jichitai.html",
     "https://www.cao.go.jp/search/notice-search.html",
-    "https://www.cao.go.jp/",
     "https://www.cao.go.jp/seisaku/seisaku.html",
     "https://www.bousai.go.jp/taisaku/index.html",
     "https://www.bousai.go.jp/oukyu/hinankankoku/index.html",
@@ -574,7 +586,6 @@
     "https://www.chusho.meti.go.jp/keiei/shokibo/2022/221117nariwai.html",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2022/221006nariwai.html",
     "https://www.chusho.meti.go.jp/earthquake2011/download/110829NDC.pdf",
-    "http://www.okinawakouko.go.jp/",
     "https://www.chusho.meti.go.jp/pamflet/g_book/h28/index.html",
     "https://www.chusho.meti.go.jp/keiei/antei/download/110531Bcp-Reserch.pdf",
     "https://www.chusho.meti.go.jp/earthquake2011/download/0302jirei-0.pdf",
@@ -589,7 +600,6 @@
     "https://www.pref.niigata.lg.jp/site/chiikishinko/jigyosaiken.html",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/261225001.pdf",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/261225002.pdf",
-    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_kettei.html",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/261218001.pdf",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/261207001.pdf",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/261116001.pdf",
@@ -622,7 +632,6 @@
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260616001.pdf",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260612001.pdf",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260528001.pdf",
-    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/hukkyuu_shotengai.html",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260520001.pdf",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260515001.pdf",
     "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/dl/260501001.pdf",
@@ -649,7 +658,6 @@
     "https://www.chusho.meti.go.jp/keiei/shokibo/2025/250825nariwai.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2025/250808nariwai.pdf",
     "https://www.chusho.meti.go.jp/shogyo/shogyo/2025/250807kino_fukugo.pdf",
-    "https://www.chusho.meti.go.jp/keiei/shokibo/2025/250730nariwai.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2025/250711nariwai.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2025/250630nariwai.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2025/250625nariwai.pdf",
@@ -680,7 +688,6 @@
     "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/karikae_youken.pdf",
     "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/karikae_gaiyo.pdf",
     "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/keikaku_sample.pdf",
-    "https://www.chusho.meti.go.jp/shogyo/shogyo/2024/241011kino_fukugo.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2024/241004nariwai.pdf",
     "https://www.chusho.meti.go.jp/shogyo/shogyo/2024/240925kino_fukugo.pdf",
     "https://www.chusho.meti.go.jp/keiei/shokibo/2024/240910nariwai.pdf",
@@ -774,26 +781,17 @@
     "https://www.jpo.go.jp/news/koho/saigai/2024_noto/soudan-madoguchi.html",
     "http://www.pcinfo.jpo.go.jp/site/4_news/3_appl/03_06.html",
     "https://www.jpo.go.jp/system/patent/pct/tetuzuki/yusenken_kaifuku.html",
-    "https://www.pref.ishikawa.lg.jp/index.html",
     "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html",
-    "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html",
-    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
-    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
     "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html",
-    "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html",
-    "https://www.pref.ishikawa.lg.jp/shigoto/index.html",
-    "https://www.pref.ishikawa.lg.jp/kensei/index.html",
     "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html",
     "https://www.pref.ishikawa.lg.jp/shinsei/index.html",
     "https://www.pref.ishikawa.lg.jp/kensei/soshiki/kenshokuin/index.html",
     "https://www.pref.ishikawa.lg.jp/sodammadoguchi/index.html",
     "https://www.pref.ishikawa.lg.jp/kurashi/seikatsu/kenzei/index.html",
     "https://www.pref.ishikawa.lg.jp/shisetsu/index.html",
-    "https://www.pref.ishikawa.lg.jp/shinchaku/index.html",
     "https://www.pref.ishikawa.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
     "https://www.pref.ishikawa.lg.jp/kensei/soshiki/soshiki/renrakusaki/index.html",
     "https://www.pref.ishikawa.lg.jp/jigyosha.html",
-    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_jisseki.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_extension.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/r6notocenter.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/r6kanazawa_siencenter.html",
@@ -810,7 +808,9 @@
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/0_nariwai_tebiki.pdf",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/0_nariwai_overview_teigaku.pdf",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/0_nariwai_teigaku_guide.pdf",
-    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/00_shinsei_manual.pdf"
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/00_shinsei_manual.pdf",
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/999_flow_checklist.pdf",
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/999_kohuyoukou.pdf"
   ],
   "skipped": [
     [
@@ -1074,8 +1074,16 @@
       "empty"
     ],
     [
+      "https://www.chusho.meti.go.jp/keiei/shokibo/2025/250730nariwai.pdf",
+      "extract: InvalidPDFException Invalid PDF structure."
+    ],
+    [
       "https://www.chusho.meti.go.jp/kinyu/sinyouhosyou/dl/keikaku_yoshiki.xlsx",
       "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.chusho.meti.go.jp/shogyo/shogyo/2024/241011kino_fukugo.pdf",
+      "extract: InvalidPDFException Invalid PDF structure."
     ],
     [
       "https://www.kanto.meti.go.jp/seisaku/chushokigyo/nariwai/index.html",
@@ -1120,6 +1128,150 @@
     [
       "https://www.pref.ishikawa.lg.jp/shichoson.html",
       "status 404"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_nariwai_checklist_1015.doc",
+      "content-type application/msword"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_nariwai_shinsei.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_nariwai_plansheet.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_nariwai_seiyaku.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_saikenshatouroku.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/2_fukkyushisetsu_seiyaku.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/2-1_reason_hisai.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/2-2-1_proof_hisai_jishin.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/2-2-2_proof_hisai_susai.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/2-2-3_proof_hisai_liquid.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/3-1_hisai_photo_jishin.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/3-2_hisai_photo_rain.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/4_mitumori_list.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/5-1_mitumori_husoku.doc",
+      "content-type application/msword"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/5-2_mitumori_retire.doc",
+      "content-type application/msword"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/6_riyoujoukyou_jigyouhi_anbun.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/7_genjoukaihukukeihi.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/8_proof_hisai_setubi.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/9_proof_unrepair.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/10_setubi_hikaku.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_shinbunya_hikaku.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/2_shinbunya_ninteikakunin.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/3_teigaku_checklist.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/4_teigaku_saikenkeikaku.xls",
+      "content-type application/vnd.ms-excel"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/5_teigaku_saikenkeikaku_kinyuu.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/3_teigaku_saikenkeikaku_nintei.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/6_teigaku_saikenkeikaku_saimumoushide.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_nariwai_yakuinlist.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/1_nariwai_doui.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/99_ishikawabcpsheet.xlsx",
+      "content-type application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/99_kyouyuuzaisan_doui.docx",
+      "content-type application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/99_kyotsu_set.zip",
+      "content-type application/zip"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/2_shisetu_set.zip",
+      "content-type application/zip"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/3_setubi_set.zip",
+      "content-type application/zip"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/99_shinbunya_set.zip",
+      "content-type application/zip"
+    ],
+    [
+      "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/99_teigaku_set.zip",
+      "content-type application/zip"
     ]
   ]
 }

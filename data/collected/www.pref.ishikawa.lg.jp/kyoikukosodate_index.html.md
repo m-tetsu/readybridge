@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "636cfbba89c44082dcc85ca1fde8a2bb5a516680757417c7093ab97cbf88a453"
-fetched_at: "2026-12-25"
+content_hash: "418c84a2e78a293c65bbb1a97119abd2a56f3d2812e77c45098e18a4f3446589"
+fetched_at: "2026-12-28"
 ---
 石川県
 
@@ -85,8 +85,8 @@ C
 
 新着情報
 
-12月24日
-県民企画展示（マナビィコーナー）
+12月28日
+非常勤職員（会計年度任用職員）の募集について（教育委員会）
 
 12月24日
 「石川県ワークライフバランス企業」登録企業一覧

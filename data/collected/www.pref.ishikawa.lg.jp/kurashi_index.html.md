@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "6737e9ec6d3011295a76a817ebb135fa124e861bc02980760d7d3f62fda6dce2"
-fetched_at: "2026-12-26"
+content_hash: "60dbf5d1c3c7dad50947c0830a4e68809ec2adb0edb6c70caea1fa4e85ac564d"
+fetched_at: "2026-12-28"
 ---
 石川県
 
@@ -85,20 +85,20 @@ C
 
 新着情報
 
+12月28日
+流域治水協議会
+
+12月28日
+県税の納付等について
+
+12月28日
+石川県住生活基本計画2026（案）に対する意見募集について
+
 12月25日
 水道管凍結について
 
 12月25日
 いしかわ森林環境税
-
-12月25日
-全日本中学生水の作文コンクール
-
-12月25日
-組織・業務内容
-
-12月25日
-第49回「全日本中学生水の作文コンクール」募集案内
 
 新着情報一覧
 新着情報RSS

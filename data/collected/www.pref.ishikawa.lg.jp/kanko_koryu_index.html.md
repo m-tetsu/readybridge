@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "842e8d543f370d200cf7b491f1488aced382706663cf5561f8c2e2d337bdaee0"
-fetched_at: "2026-12-26"
+content_hash: "9a08c484b4ef5c3a4e1af3c9092468e12bddf5f0aaa5a048a719adf4922cd916"
+fetched_at: "2026-12-28"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月28日
+いしかわ文化財ナビ
+
 12月25日
 石川ウッドセンターについて
 
@@ -93,9 +96,6 @@ C
 
 12月24日
 「いしかわの里山里海 物産フェア」開催！
-
-12月22日
-パスポート申請のマイナポータルサイトのメンテナンスについて
 
 12月22日
 トップスポーツチーム県民スペシャル応援デーについて

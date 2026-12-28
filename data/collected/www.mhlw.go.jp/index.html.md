@@ -6,8 +6,8 @@ pillar: "recover"
 category: "wage"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "b537d8879be81e0dbc38e1c5c199b21153d5eef3e17ab78f26c75f1d974a51c9"
-fetched_at: "2026-12-26"
+content_hash: "0841bc3ccfc64b1f1761c6749b24712fcd43cec02274965fd2ed8fcccd1716a5"
+fetched_at: "2026-12-28"
 ---
 マイナポの一部機能停止に伴う厚労省関係の手続
 
@@ -25,6 +25,11 @@ fetched_at: "2026-12-26"
 報道発表
 審議会等
 その他
+
+2026年12月28日
+採用情報
+採用情報（期間業務職員（保険局）募集情報）
+NEW
 
 2026年12月25日
 その他
@@ -44,11 +49,6 @@ NEW
 2026年12月25日
 その他
 職業紹介事業における職種別手数料、離職状況について
-NEW
-
-2026年12月25日
-審議会等
-社会保障審議会介護保険部会意見
 NEW
 
 新着情報一覧

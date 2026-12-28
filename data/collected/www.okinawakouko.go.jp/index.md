@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "59ddd932a8fcd65d45f9c49d960dde82547574b1305258922077dbe3283dfa61"
-fetched_at: "2026-12-26"
+content_hash: "c922a39c27894b0cb1b2788e554aaea8a3277538b4c18c082abbccf00a2683df"
+fetched_at: "2026-12-28"
 ---
 特別相談窓口
 
@@ -135,6 +135,10 @@ RSS
 
 お知らせ
 
+2026年12月28日
+
+商工会議所・商工会において「出張融資相談会」を開催
+
 2026年12月25日
 
 【動画】「中小企業のためのサイバーセキュリティ対策」を公開しました
@@ -150,10 +154,6 @@ RSS
 2026年12月16日
 
 令和９年沖縄振興開発金融公庫「新年名刺交換会」のご案内
-
-2026年12月11日
-
-商工会議所・商工会において「出張融資相談会」を開催
 
 お知らせ一覧
 RSS

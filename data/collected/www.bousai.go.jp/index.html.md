@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "fba4ca1a4f8efe3cf2e70a5f8d864f35f9f0902c2deabe8761c9601124253ed7"
-fetched_at: "2026-12-26"
+content_hash: "e2d7efa30df549f22a4735238d02a278f98ac9d39748cb5d00d903e86a514ebe"
+fetched_at: "2026-12-28"
 ---
 日本の防災をかえていく。
 
@@ -26,6 +26,10 @@ fetched_at: "2026-12-26"
 令和6年能登半島地震について
 
 新着情報記者発表
+
+12月25日公表
+
+地域と共に考える「防災推進国民会議」を全国３か所で開催します
 
 12月25日公表
 

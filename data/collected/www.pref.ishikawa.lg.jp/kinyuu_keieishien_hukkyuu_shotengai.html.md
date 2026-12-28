@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "74aaf9d8fbb301d283a0348f584d9ee80878efa1c75732acd1cb8c7735d59a01"
-fetched_at: "2026-12-22"
+content_hash: "15fdc19dc7d73ea75f28aa937208de75c11501ed5b1e27a83f822e22620d666b"
+fetched_at: "2026-12-28"
 ---
 石川県
 
@@ -124,12 +124,12 @@ C
 
 商工労働部経営支援課
 
+営業再開支援補助金
 認定エッセンシャルサービス制度について（生活維持物品役務需要減等事業適応計画）
 石川県なりわい再建支援補助金
 石川県なりわい再建支援補助金の交付決定について
 なりわい再建支援補助金の実績報告について
 チャレンジ支援補助金
-営業再開支援補助金
 R8.8大雨被災事業者再建支援補助金
 起業促進補助金
 賃上げ事業者支援センター

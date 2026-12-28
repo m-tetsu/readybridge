@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "ad3675f97eb9a9d1521b7f47c956dc8ec12a321efccddeb8e2b96bd2ec56bcad"
-fetched_at: "2026-12-26"
+content_hash: "5ac1da40fb1d72d2999a4f7d97d0850f9d4f3d18d48f55f12040eff08a2ae320"
+fetched_at: "2026-12-28"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+12月28日
+管理部
+
 12月25日
 漁海況情報
 
@@ -92,13 +95,10 @@ C
 里山里海ビジネスワークショップの開催について
 
 12月25日
-石川県委託訓練 事業者向け各種お知らせ
-
-12月25日
 旅行業について
 
 12月25日
-これまでの検査結果
+石川県委託訓練 事業者向け各種お知らせ
 
 新着情報一覧
 新着情報RSS
