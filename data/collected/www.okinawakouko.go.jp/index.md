@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "c922a39c27894b0cb1b2788e554aaea8a3277538b4c18c082abbccf00a2683df"
-fetched_at: "2026-12-28"
+content_hash: "e9fc69375765c05acbc0dcad9247aabcb7823ecfd14b521f4e85ef2bd47b578b"
+fetched_at: "2026-12-29"
 ---
 特別相談窓口
 
@@ -110,7 +110,7 @@ Zaimon（e-Taxデータ受付サービス）
 
 ニュースリリース
 
-2026年12月24日
+2026年12月25日
 
 令和9年度沖縄公庫予算案について ～「民間主導の自立型経済の発展」、「強い沖縄経済」の実現に向けて～
 

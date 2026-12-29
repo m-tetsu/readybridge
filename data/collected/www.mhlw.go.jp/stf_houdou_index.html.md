@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "0c3ae8fbc25fb3175e9d073afa42555cc78943674fbc59bfb540608ee22153ea"
-fetched_at: "2026-11-30"
+content_hash: "5cfbbaa6d386d192cd61fc8426ee4bf4db643cbb224c993a3cafd49f1a1b7ef3"
+fetched_at: "2026-12-29"
 ---
 ホーム
 >
@@ -22,6 +22,10 @@ fetched_at: "2026-11-30"
 報道発表資料を掲載しています。
 
 年月区分
+
+2027年
+
+1月
 
 2026年
 

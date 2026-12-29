@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "4a5c0902cf246743b06234076c20a3f9ba0297ddd18eea874f280d13e86b2c14"
-fetched_at: "2026-12-25"
+content_hash: "6f1296aefbd7cb16c18399708abf1e615e262dea8b5481cd0e81a25d1be73094"
+fetched_at: "2026-12-29"
 ---
 特許庁
 
@@ -599,7 +599,6 @@ PCT関連資料
 
 特許情報プラットフォーム（J-PlatPat）（外部サイトへリンク）
 外国特許情報サービス FOPISER（外部サイトへリンク）
-画像意匠公報検索支援ツール（外部サイトへリンク）
 ワン・ポータル・ドシエ（OPD）照会（外部サイトへリンク）
 
 閉じる
@@ -790,7 +789,6 @@ G7知財庁長官級会談が開催されました
 特許検索ポータルサイト
 特許情報プラットフォーム（J-PlatPat）（外部サイトへリンク）
 外国特許情報サービス FOPISER（外部サイトへリンク）
-画像意匠公報検索支援ツール（外部サイトへリンク）
 ワン・ポータル・ドシエ（OPD）照会（外部サイトへリンク）
 
 法令等を知りたい

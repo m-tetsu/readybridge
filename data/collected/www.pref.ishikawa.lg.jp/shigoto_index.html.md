@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "5ac1da40fb1d72d2999a4f7d97d0850f9d4f3d18d48f55f12040eff08a2ae320"
-fetched_at: "2026-12-28"
+content_hash: "9230346934a72e5a3bda0801acdb53e25b6eaaa834382078f81d16a56e9d3f0c"
+fetched_at: "2026-12-29"
 ---
 石川県
 
@@ -86,6 +86,9 @@ C
 新着情報
 
 12月28日
+【能登在住の事業者の方へ】能登事業者支援センターの開設について
+
+12月28日
 管理部
 
 12月25日
@@ -96,9 +99,6 @@ C
 
 12月25日
 旅行業について
-
-12月25日
-石川県委託訓練 事業者向け各種お知らせ
 
 新着情報一覧
 新着情報RSS

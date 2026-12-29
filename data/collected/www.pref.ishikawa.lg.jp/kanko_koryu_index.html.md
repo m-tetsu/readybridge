@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "9a08c484b4ef5c3a4e1af3c9092468e12bddf5f0aaa5a048a719adf4922cd916"
-fetched_at: "2026-12-28"
+content_hash: "0da0327a729028fd8074bc0555abe87410edae382c2d3dc274a17c51f3f54b15"
+fetched_at: "2026-12-29"
 ---
 石川県
 
@@ -88,7 +88,7 @@ C
 12月28日
 いしかわ文化財ナビ
 
-12月25日
+12月28日
 石川ウッドセンターについて
 
 12月24日

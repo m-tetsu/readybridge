@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "60dbf5d1c3c7dad50947c0830a4e68809ec2adb0edb6c70caea1fa4e85ac564d"
-fetched_at: "2026-12-28"
+content_hash: "2aad7ceb412e9bd756db5c51e55eababece32729a3810643c18fd8cbbe998957"
+fetched_at: "2026-12-29"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月29日
+令和8年度 住宅向け太陽光発電設備等普及促進事業費補助金
+
+12月28日
+水道管凍結について
+
 12月28日
 流域治水協議会
 
@@ -92,13 +98,7 @@ C
 県税の納付等について
 
 12月28日
-石川県住生活基本計画2026（案）に対する意見募集について
-
-12月25日
-水道管凍結について
-
-12月25日
-いしかわ森林環境税
+石川県都市計画審議会
 
 新着情報一覧
 新着情報RSS

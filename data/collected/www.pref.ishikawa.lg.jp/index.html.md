@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "37e4b3dad06d35b3bc16496b4352dbca8a33be7fc3d03b212d8c8fb36aaf0436"
-fetched_at: "2026-12-28"
+content_hash: "3de0fd231eff112abf1e7075c39a9f54bd8ad462f0bd9b7af4c5ece7dd2692b0"
+fetched_at: "2026-12-29"
 ---
 石川県
 
@@ -163,10 +163,10 @@ C
 新着情報
 
 意見募集（パブリックコメント）（2026年12月28日）
+19階展望ロビー年末年始のご利用案内（2026年12月28日）
 石川県国民健康保険運営方針（中間見直し案）に関する意見募集について（令和８年度）（2026年12月26日）
 知事定例記者会見（令和8年12月24日）（2026年12月25日）
 教育委員会教職員課（2026年12月25日）
-大雪に関する情報(令和8年度)（2026年12月25日）
 
 新着情報一覧
 新着情報RSS

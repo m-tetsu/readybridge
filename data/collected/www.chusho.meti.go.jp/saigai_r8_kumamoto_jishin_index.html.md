@@ -6,15 +6,15 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "00c4841efa4b2ff1e6e460dd6c8a22c4d41ac086354302a0ff2abdf2832cdbd1"
-fetched_at: "2026-12-24"
+content_hash: "80ec6f17f7f224d60ddde10bbcba1ca6e8db0433583114ede37c7ba33e640fc7"
+fetched_at: "2026-12-29"
 ---
 令和8年熊本地震に伴う災害関連情報
 
 令和8年熊本地震により影響を受けた中小企業・小規模事業者向けの支援施策として、相談窓口、補助金等の救済措置、資金繰り支援、ガイドブック・リーフレット等の情報を掲載しています。
 中小企業者向け支援策ガイドブック
 
-中小企業者向け支援策ガイドブック(第4版)
+中小企業者向け支援策ガイドブック(第5版)
 
 リーフレット
 
