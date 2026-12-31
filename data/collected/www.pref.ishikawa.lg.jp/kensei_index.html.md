@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "4af6fe921f58b71b8cbfbab51e14d2ecb9e2306e5f825d5336e76dd86f79f6c2"
-fetched_at: "2026-12-29"
+content_hash: "207f1775b50a98942fc550f3cebcee34c614f793530a0fdc6cad973175ff7aea"
+fetched_at: "2026-12-31"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+12月31日
+新聞 広報いしかわ
+
+12月30日
+知事のページ - 知事の動き - 令和8年12月
+
 12月28日
 全国型市場公募地方債
 
@@ -93,12 +99,6 @@ C
 
 12月28日
 県民ふれあい公社の記者発表資料（令和8年度）
-
-12月28日
-戦略広報課の記者発表資料（令和8年度）
-
-12月28日
-防災対策課の記者発表資料（令和8年度）
 
 新着情報一覧
 新着情報RSS

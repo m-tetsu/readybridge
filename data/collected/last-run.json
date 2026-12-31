@@ -1,15 +1,16 @@
 {
   "summary": {
-    "ran_at": "2026-12-30T02:21:46.085Z",
+    "ran_at": "2026-12-31T02:04:46.149Z",
     "pages_fetched": 800,
     "new": 0,
-    "changed": 1,
-    "unchanged": 799,
+    "changed": 2,
+    "unchanged": 798,
     "skipped": 77
   },
   "new": [],
   "changed": [
-    "https://www.pref.fukui.lg.jp/index.html"
+    "https://www.pref.fukui.lg.jp/index.html",
+    "https://www.pref.ishikawa.lg.jp/kensei/index.html"
   ],
   "unchanged": [
     "https://www.chusho.meti.go.jp/saigai.html",
@@ -782,7 +783,6 @@
     "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html",
     "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html",
     "https://www.pref.ishikawa.lg.jp/shigoto/index.html",
-    "https://www.pref.ishikawa.lg.jp/kensei/index.html",
     "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html",
     "https://www.pref.ishikawa.lg.jp/shinsei/index.html",
     "https://www.pref.ishikawa.lg.jp/kensei/soshiki/kenshokuin/index.html",

@@ -864,9 +864,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/saigai_202401jishin-mokutekibetsu.html.md"
   },
   "https://www.pref.fukui.lg.jp/index.html": {
-    "hash": "4f37cee6eae4820c37c36b515c53c2a364f340e6bae3668bf4ae53cee9e2aa98",
+    "hash": "f4db01e74dbea74dd492df1a56e3cba105717d19b4f1f24e006d5e04e7951a15",
     "title": "ホーム | 福井県ホームページ",
-    "fetched_at": "2026-12-30",
+    "fetched_at": "2026-12-31",
     "file": "data/collected/www.pref.fukui.lg.jp/index.html.md"
   },
   "https://www.pref.niigata.lg.jp/sec/kikitaisaku/240101jishin.html": {
@@ -4524,9 +4524,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/shigoto_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kensei/index.html": {
-    "hash": "4af6fe921f58b71b8cbfbab51e14d2ecb9e2306e5f825d5336e76dd86f79f6c2",
+    "hash": "207f1775b50a98942fc550f3cebcee34c614f793530a0fdc6cad973175ff7aea",
     "title": "県政情報・統計 | 石川県",
-    "fetched_at": "2026-12-29",
+    "fetched_at": "2026-12-31",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kensei_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html": {
