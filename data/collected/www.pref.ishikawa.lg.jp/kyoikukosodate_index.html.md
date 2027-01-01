@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "4b43b4d1105c9c61bf86fe6d37a329f118f7a5687d032fbe232313084866ca4d"
-fetched_at: "2026-12-29"
+content_hash: "deddbb6571c3f94c30872cdf12a701ac59ad08abf19d7ead5ad22a83c80bcb15"
+fetched_at: "2027-01-01"
 ---
 石川県
 
@@ -85,6 +85,12 @@ C
 
 新着情報
 
+1月1日
+家畜人工授精師になるには
+
+1月1日
+ウイークエンドいしかわ
+
 12月28日
 看護観発表会
 
@@ -93,12 +99,6 @@ C
 
 12月24日
 教育委員会記者発表資料 令和8年度12月分
-
-12月24日
-「石川県ワークライフバランス企業」登録企業一覧
-
-12月24日
-建設業
 
 新着情報一覧
 新着情報RSS

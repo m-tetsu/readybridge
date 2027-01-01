@@ -6,22 +6,21 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "f4db01e74dbea74dd492df1a56e3cba105717d19b4f1f24e006d5e04e7951a15"
-fetched_at: "2026-12-31"
+content_hash: "737754664338e518aae680f32599ccfc9956f9579b840a6a8e6c67c41081424b"
+fetched_at: "2027-01-01"
 ---
 注目キーワード
 
 国道364号(丸岡町竹田地区)通行可
 福井県職員採用
 家事をもっとラクに
+ふく恋キャンペーン
 福井県職員クレド
 いいとこ掘りだくさんキャンペーン
-インフルエンザに注意
-もっと見る 全国豊かな海づくり大会
+もっと見る インフルエンザに注意
+全国豊かな海づくり大会
 大雨に対する緊急支援
 リチウムイオン電池
-満タン&灯油プラス1缶運動
-生活学習館休館
 
 属性から探す
 

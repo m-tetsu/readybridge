@@ -864,9 +864,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/saigai_202401jishin-mokutekibetsu.html.md"
   },
   "https://www.pref.fukui.lg.jp/index.html": {
-    "hash": "f4db01e74dbea74dd492df1a56e3cba105717d19b4f1f24e006d5e04e7951a15",
+    "hash": "737754664338e518aae680f32599ccfc9956f9579b840a6a8e6c67c41081424b",
     "title": "ホーム | 福井県ホームページ",
-    "fetched_at": "2026-12-31",
+    "fetched_at": "2027-01-01",
     "file": "data/collected/www.pref.fukui.lg.jp/index.html.md"
   },
   "https://www.pref.niigata.lg.jp/sec/kikitaisaku/240101jishin.html": {
@@ -2982,15 +2982,15 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/kurashi_anzen_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kurashi/index.html": {
-    "hash": "2aad7ceb412e9bd756db5c51e55eababece32729a3810643c18fd8cbbe998957",
+    "hash": "1cc98021836de4204d1ae0605e1be6c9def8bd1af676eb366d5e65e3927fe119",
     "title": "くらし・環境 | 石川県",
-    "fetched_at": "2026-12-29",
+    "fetched_at": "2027-01-01",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kurashi_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html": {
-    "hash": "4b43b4d1105c9c61bf86fe6d37a329f118f7a5687d032fbe232313084866ca4d",
+    "hash": "deddbb6571c3f94c30872cdf12a701ac59ad08abf19d7ead5ad22a83c80bcb15",
     "title": "教育・子育て | 石川県",
-    "fetched_at": "2026-12-29",
+    "fetched_at": "2027-01-01",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kyoikukosodate_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html": {
@@ -3558,9 +3558,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/bcp.md"
   },
   "https://www.mlit.go.jp/mizukokudo/index.html": {
-    "hash": "832061410dc6afafaf96451be584845949cdf9d1de5d03e7a3164f512837bac5",
+    "hash": "b4497b3a4357d289f83092ce15e2e4ec6904c48f9e4cd7fe9a78ebae85e16d09",
     "title": "水管理・国土保全 - 国土交通省",
-    "fetched_at": "2026-12-29",
+    "fetched_at": "2027-01-01",
     "file": "data/collected/www.mlit.go.jp/mizukokudo_index.html.md"
   },
   "https://www.mlit.go.jp/river/kasen/index.html": {
@@ -4374,9 +4374,9 @@
     "file": "data/collected/www.chusho.meti.go.jp/keiei_antei_bousai_2022_220627.html.md"
   },
   "https://www.chusho.meti.go.jp/": {
-    "hash": "31042206c673c6dc3ab4f62de2e5677fa7fc67421464d1c32a120621f4e28655",
+    "hash": "c36a2a302b28ad09eb774859246939faad94b96a82104a81c187ede00856d060",
     "title": "経済産業省 中小企業庁",
-    "fetched_at": "2026-12-29",
+    "fetched_at": "2027-01-01",
     "file": "data/collected/www.chusho.meti.go.jp/index.md"
   },
   "https://www.chusho.meti.go.jp/keiei/index.html": {
@@ -4524,9 +4524,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/shigoto_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kensei/index.html": {
-    "hash": "207f1775b50a98942fc550f3cebcee34c614f793530a0fdc6cad973175ff7aea",
+    "hash": "ce6612a422c554009aff13e48b082d1f85b94ad380895583de462fe70a80c91a",
     "title": "県政情報・統計 | 石川県",
-    "fetched_at": "2026-12-31",
+    "fetched_at": "2027-01-01",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kensei_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html": {
@@ -4572,9 +4572,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/shinchaku_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/cgi-bin/event_cal_multi/calendar.cgi": {
-    "hash": "feac99a0c1a3935e33761c5787e9ecad65af5c59d92d9624f4e6b76c38f2df53",
+    "hash": "658e670224b99f9753e2aeecba1e424b4e98c567315cc2afe9052a4c60b9a21d",
     "title": "イベント情報 | 石川県ホームページ",
-    "fetched_at": "2026-12-01",
+    "fetched_at": "2027-01-01",
     "file": "data/collected/www.pref.ishikawa.lg.jp/cgi-bin_event_cal_multi_calendar.cgi.md"
   },
   "https://www.pref.ishikawa.lg.jp/kensei/soshiki/soshiki/renrakusaki/index.html": {

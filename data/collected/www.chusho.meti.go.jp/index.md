@@ -6,8 +6,8 @@ pillar: "prepare"
 category: "bcp"
 disaster_scope: "general"
 content_type: "html"
-content_hash: "31042206c673c6dc3ab4f62de2e5677fa7fc67421464d1c32a120621f4e28655"
-fetched_at: "2026-12-29"
+content_hash: "c36a2a302b28ad09eb774859246939faad94b96a82104a81c187ede00856d060"
+fetched_at: "2027-01-01"
 ---
 重要なお知らせ
 
@@ -22,6 +22,8 @@ fetched_at: "2026-12-29"
 
 公式X
 
+2027年1月1日
+中小企業庁長官 令和9年 年頭所感
 2026年12月28日
 令和9年度版の中小企業向け補助金のチラシを公表しました
 2026年12月28日

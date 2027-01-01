@@ -1,16 +1,21 @@
 {
   "summary": {
-    "ran_at": "2026-12-31T02:04:46.149Z",
+    "ran_at": "2027-01-01T02:21:09.868Z",
     "pages_fetched": 800,
     "new": 0,
-    "changed": 2,
-    "unchanged": 798,
-    "skipped": 77
+    "changed": 7,
+    "unchanged": 793,
+    "skipped": 78
   },
   "new": [],
   "changed": [
     "https://www.pref.fukui.lg.jp/index.html",
-    "https://www.pref.ishikawa.lg.jp/kensei/index.html"
+    "https://www.mlit.go.jp/mizukokudo/index.html",
+    "https://www.chusho.meti.go.jp/",
+    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
+    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
+    "https://www.pref.ishikawa.lg.jp/kensei/index.html",
+    "https://www.pref.ishikawa.lg.jp/cgi-bin/event_cal_multi/calendar.cgi"
   ],
   "unchanged": [
     "https://www.chusho.meti.go.jp/saigai.html",
@@ -189,7 +194,6 @@
     "https://www.jpo.go.jp/news/koho/saigai/saigai-tetsuduki-20240104.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai.html",
     "https://www.pref.fukui.lg.jp/doc/sinsan/nariwai.html",
-    "https://www.pref.niigata.lg.jp/site/chiikishinko/nariwai.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/0_nariwai_question.pdf",
     "https://www.pref.fukui.lg.jp/doc/sinsan/nariwai_d/fil/qa.pdf",
     "https://www.chusho.meti.go.jp/saigai/r6_noto_jishin/dl/shokibo_jizoku_saigai_qa.pdf",
@@ -384,7 +388,6 @@
     "https://www.nta.go.jp/taxes/zeirishi/zeirishiseido/qa.htm",
     "https://www.nta.go.jp/taxes/sake/index.htm",
     "https://www.nta.go.jp/taxes/kids/index.htm",
-    "https://www.mlit.go.jp/mizukokudo/index.html",
     "https://www.mlit.go.jp/river/kasen/index.html",
     "https://www.mlit.go.jp/river/dam/index.html",
     "https://www.mlit.go.jp/mizukokudo/sabo/index.html",
@@ -518,7 +521,6 @@
     "https://www.caicm.go.jp/business/keizokuryoku.html",
     "https://www.chusho.meti.go.jp/keiei/antei/bousai/2024/240115.html",
     "https://www.chusho.meti.go.jp/keiei/antei/bousai/2022/220627.html",
-    "https://www.chusho.meti.go.jp/",
     "https://www.chusho.meti.go.jp/keiei/index.html",
     "https://www.chusho.meti.go.jp/keiei/antei/index.html",
     "https://www.chusho.meti.go.jp/bcp/contents/level_a/bcpgl_01_3.html",
@@ -778,8 +780,6 @@
     "https://www.pref.ishikawa.lg.jp/index.html",
     "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html",
     "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html",
-    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
-    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
     "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html",
     "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html",
     "https://www.pref.ishikawa.lg.jp/shigoto/index.html",
@@ -790,7 +790,6 @@
     "https://www.pref.ishikawa.lg.jp/kurashi/seikatsu/kenzei/index.html",
     "https://www.pref.ishikawa.lg.jp/shisetsu/index.html",
     "https://www.pref.ishikawa.lg.jp/shinchaku/index.html",
-    "https://www.pref.ishikawa.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
     "https://www.pref.ishikawa.lg.jp/kensei/soshiki/soshiki/renrakusaki/index.html",
     "https://www.pref.ishikawa.lg.jp/jigyosha.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_jisseki.html",
@@ -810,7 +809,8 @@
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/0_nariwai_tebiki.pdf",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/0_nariwai_overview_teigaku.pdf",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/0_nariwai_teigaku_guide.pdf",
-    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/00_shinsei_manual.pdf"
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/00_shinsei_manual.pdf",
+    "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/documents/999_flow_checklist.pdf"
   ],
   "skipped": [
     [
@@ -892,6 +892,10 @@
     [
       "https://www.meti.go.jp/press/2023/01/20240103003/20240103003.html",
       "empty"
+    ],
+    [
+      "https://www.pref.niigata.lg.jp/site/chiikishinko/nariwai.html",
+      "status 404"
     ],
     [
       "https://www.pref.niigata.lg.jp/uploaded/attachment/420265.pdf",

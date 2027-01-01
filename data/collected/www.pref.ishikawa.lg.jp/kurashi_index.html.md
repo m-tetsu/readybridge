@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "2aad7ceb412e9bd756db5c51e55eababece32729a3810643c18fd8cbbe998957"
-fetched_at: "2026-12-29"
+content_hash: "1cc98021836de4204d1ae0605e1be6c9def8bd1af676eb366d5e65e3927fe119"
+fetched_at: "2027-01-01"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+1月1日
+石川県土地収用事業認定審議会について
+
 12月29日
 令和8年度 住宅向け太陽光発電設備等普及促進事業費補助金
 
@@ -96,9 +99,6 @@ C
 
 12月28日
 県税の納付等について
-
-12月28日
-石川県都市計画審議会
 
 新着情報一覧
 新着情報RSS
