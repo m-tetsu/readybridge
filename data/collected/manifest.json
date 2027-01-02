@@ -864,9 +864,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/saigai_202401jishin-mokutekibetsu.html.md"
   },
   "https://www.pref.fukui.lg.jp/index.html": {
-    "hash": "737754664338e518aae680f32599ccfc9956f9579b840a6a8e6c67c41081424b",
+    "hash": "d0bf050e9612b9d32d9c98fcf0e53bd0ce726e05d307ad950de93888c6c3c146",
     "title": "ホーム | 福井県ホームページ",
-    "fetched_at": "2027-01-01",
+    "fetched_at": "2027-01-02",
     "file": "data/collected/www.pref.fukui.lg.jp/index.html.md"
   },
   "https://www.pref.niigata.lg.jp/sec/kikitaisaku/240101jishin.html": {
@@ -2976,9 +2976,9 @@
     "file": "data/collected/www.pref.ishikawa.lg.jp/kinkyu_kanri.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html": {
-    "hash": "0bc38709b089b54ecbfbc00fdba77da2bec029f2ddc79e642f8e1940dcf23816",
+    "hash": "55d1ab3e0b38039ef8e1c674aaa0173f4e9b86ebbf9bb120c243fcfd86204042",
     "title": "防災・安全・安心 | 石川県",
-    "fetched_at": "2026-12-29",
+    "fetched_at": "2027-01-02",
     "file": "data/collected/www.pref.ishikawa.lg.jp/kurashi_anzen_index.html.md"
   },
   "https://www.pref.ishikawa.lg.jp/kurashi/index.html": {

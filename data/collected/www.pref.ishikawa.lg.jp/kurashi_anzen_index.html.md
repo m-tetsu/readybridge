@@ -6,8 +6,8 @@ pillar: "recover"
 category: "finance"
 disaster_scope: "reiwa-6-noto"
 content_type: "html"
-content_hash: "0bc38709b089b54ecbfbc00fdba77da2bec029f2ddc79e642f8e1940dcf23816"
-fetched_at: "2026-12-29"
+content_hash: "55d1ab3e0b38039ef8e1c674aaa0173f4e9b86ebbf9bb120c243fcfd86204042"
+fetched_at: "2027-01-02"
 ---
 石川県
 
@@ -85,6 +85,9 @@ C
 
 新着情報
 
+1月1日
+令和6年能登半島地震・令和6年奥能登豪雨犠牲者追悼式を開催しました
+
 12月28日
 令和6年能登半島地震 復旧・復興のあゆみ
 
@@ -96,9 +99,6 @@ C
 
 12月25日
 「のとピッと」コラボレーションイベント・キャンペーン一覧
-
-12月25日
-高圧ガス保安法
 
 新着情報一覧
 新着情報RSS

@@ -1,21 +1,16 @@
 {
   "summary": {
-    "ran_at": "2027-01-01T02:21:09.868Z",
+    "ran_at": "2027-01-02T02:23:40.011Z",
     "pages_fetched": 800,
     "new": 0,
-    "changed": 7,
-    "unchanged": 793,
+    "changed": 2,
+    "unchanged": 798,
     "skipped": 78
   },
   "new": [],
   "changed": [
     "https://www.pref.fukui.lg.jp/index.html",
-    "https://www.mlit.go.jp/mizukokudo/index.html",
-    "https://www.chusho.meti.go.jp/",
-    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
-    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
-    "https://www.pref.ishikawa.lg.jp/kensei/index.html",
-    "https://www.pref.ishikawa.lg.jp/cgi-bin/event_cal_multi/calendar.cgi"
+    "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html"
   ],
   "unchanged": [
     "https://www.chusho.meti.go.jp/saigai.html",
@@ -388,6 +383,7 @@
     "https://www.nta.go.jp/taxes/zeirishi/zeirishiseido/qa.htm",
     "https://www.nta.go.jp/taxes/sake/index.htm",
     "https://www.nta.go.jp/taxes/kids/index.htm",
+    "https://www.mlit.go.jp/mizukokudo/index.html",
     "https://www.mlit.go.jp/river/kasen/index.html",
     "https://www.mlit.go.jp/river/dam/index.html",
     "https://www.mlit.go.jp/mizukokudo/sabo/index.html",
@@ -521,6 +517,7 @@
     "https://www.caicm.go.jp/business/keizokuryoku.html",
     "https://www.chusho.meti.go.jp/keiei/antei/bousai/2024/240115.html",
     "https://www.chusho.meti.go.jp/keiei/antei/bousai/2022/220627.html",
+    "https://www.chusho.meti.go.jp/",
     "https://www.chusho.meti.go.jp/keiei/index.html",
     "https://www.chusho.meti.go.jp/keiei/antei/index.html",
     "https://www.chusho.meti.go.jp/bcp/contents/level_a/bcpgl_01_3.html",
@@ -779,10 +776,12 @@
     "https://www.jpo.go.jp/system/patent/pct/tetuzuki/yusenken_kaifuku.html",
     "https://www.pref.ishikawa.lg.jp/index.html",
     "https://www.pref.ishikawa.lg.jp/kinkyu/kanri.html",
-    "https://www.pref.ishikawa.lg.jp/kurashi/anzen/index.html",
+    "https://www.pref.ishikawa.lg.jp/kurashi/index.html",
+    "https://www.pref.ishikawa.lg.jp/kyoikukosodate/index.html",
     "https://www.pref.ishikawa.lg.jp/iryo_fukushi/index.html",
     "https://www.pref.ishikawa.lg.jp/kanko_koryu/index.html",
     "https://www.pref.ishikawa.lg.jp/shigoto/index.html",
+    "https://www.pref.ishikawa.lg.jp/kensei/index.html",
     "https://www.pref.ishikawa.lg.jp/about_site/tsukaikata/index.html",
     "https://www.pref.ishikawa.lg.jp/shinsei/index.html",
     "https://www.pref.ishikawa.lg.jp/kensei/soshiki/kenshokuin/index.html",
@@ -790,6 +789,7 @@
     "https://www.pref.ishikawa.lg.jp/kurashi/seikatsu/kenzei/index.html",
     "https://www.pref.ishikawa.lg.jp/shisetsu/index.html",
     "https://www.pref.ishikawa.lg.jp/shinchaku/index.html",
+    "https://www.pref.ishikawa.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
     "https://www.pref.ishikawa.lg.jp/kensei/soshiki/soshiki/renrakusaki/index.html",
     "https://www.pref.ishikawa.lg.jp/jigyosha.html",
     "https://www.pref.ishikawa.lg.jp/kinyuu/keieishien/nariwai_jisseki.html",
